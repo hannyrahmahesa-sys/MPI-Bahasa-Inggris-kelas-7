@@ -1,0 +1,3162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENGLISH ADVENTURE: ABOUT ME - SMPN 2 Kalianda</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Fredoka (3D/Cartoon Friendly Headings) & Nunito (Readable Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Fredoka', 'sans-serif'],
+            sans: ['Nunito', 'sans-serif'],
+          },
+          colors: {
+            pastelBlue: '#E0F2FE',
+            pastelPurple: '#F3E8FF',
+            pastelYellow: '#FEF9C3',
+            pastelMint: '#DCFCE7',
+            pastelPink: '#FCE7F3',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom 3D Cartoon UI & Animations */
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: linear-gradient(135deg, #E0F2FE 0%, #F3E8FF 35%, #FCE7F3 70%, #FEF9C3 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: #1E293B;
+    }
+
+    h1, h2, h3, .font-cartoon {
+      font-family: 'Fredoka', sans-serif;
+    }
+
+    /* 3D Tactile Cartoon Buttons */
+    .btn-3d {
+      transition: all 0.15s cubic-bezier(0.34, 1.56, 0.64, 1);
+      box-shadow: 0 6px 0 rgba(15, 23, 42, 0.18), 0 10px 20px rgba(15, 23, 42, 0.12);
+    }
+    .btn-3d:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 9px 0 rgba(15, 23, 42, 0.18), 0 14px 24px rgba(15, 23, 42, 0.16);
+    }
+    .btn-3d:active {
+      transform: translateY(4px);
+      box-shadow: 0 2px 0 rgba(15, 23, 42, 0.2), 0 4px 8px rgba(15, 23, 42, 0.1);
+    }
+
+    /* 3D Glossy Card */
+    .card-3d {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 12px 28px -6px rgba(59, 130, 246, 0.15), 0 4px 10px -2px rgba(168, 85, 247, 0.1);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card-3d-hover:hover {
+      transform: translateY(-6px) scale(1.01);
+      box-shadow: 0 20px 35px -8px rgba(59, 130, 246, 0.22), 0 8px 16px -4px rgba(236, 72, 153, 0.15);
+    }
+
+    /* 3D Text Title Effect */
+    .title-3d {
+      text-shadow:
+        0 3px 0 #1D4ED8,
+        0 6px 0 #1E3A8A,
+        0 12px 20px rgba(30, 58, 138, 0.35);
+    }
+    .subtitle-3d {
+      text-shadow:
+        0 2px 0 #BE185D,
+        0 4px 0 #831843,
+        0 8px 15px rgba(131, 24, 67, 0.25);
+    }
+
+    /* Floating Cloud & Character Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes driftCloud {
+      0% { transform: translateX(-10px); }
+      50% { transform: translateX(15px); }
+      100% { transform: translateX(-10px); }
+    }
+    @keyframes bounceTalk {
+      0%, 100% { transform: scale(1) translateY(0); }
+      50% { transform: scale(1.06) translateY(-8px); }
+    }
+    @keyframes shakeWrong {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-8px); }
+      40%, 80% { transform: translateX(8px); }
+    }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.92) translateY(12px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    @keyframes pulseWave {
+      0%, 100% { height: 8px; }
+      50% { height: 26px; }
+    }
+
+    .animate-float { animation: floatSlow 3.6s ease-in-out infinite; }
+    .animate-float-delay { animation: floatSlow 4.2s ease-in-out 1s infinite; }
+    .animate-cloud { animation: driftCloud 8s ease-in-out infinite; }
+    .animate-talk { animation: bounceTalk 0.65s ease-in-out infinite; }
+    .animate-shake { animation: shakeWrong 0.45s ease-in-out; }
+    .animate-pop { animation: popIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    .wave-bar {
+      animation: pulseWave 0.6s ease-in-out infinite;
+    }
+
+    /* Print Styles for LKPD */
+    @media print {
+      body * { visibility: hidden; }
+      #lkpd-printable, #lkpd-printable * { visibility: visible; }
+      #lkpd-printable {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: white !important;
+        box-shadow: none !important;
+        border: none !important;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="selection:bg-purple-200 selection:text-purple-900">
+
+  <!-- Animated School Background SVG Layer -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden opacity-75">
+    <svg class="w-full h-full" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.7" />
+          <stop offset="55%" stop-color="#F3E8FF" stop-opacity="0.5" />
+          <stop offset="100%" stop-color="#DCFCE7" stop-opacity="0.6" />
+        </linearGradient>
+        <linearGradient id="hillGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#86EFAC" />
+          <stop offset="100%" stop-color="#4ADE80" />
+        </linearGradient>
+      </defs>
+      <rect width="1440" height="900" fill="url(#skyGrad)" />
+      <!-- Sun -->
+      <circle cx="1280" cy="120" r="65" fill="#FDE047" opacity="0.85" />
+      <circle cx="1280" cy="120" r="85" fill="#FEF08A" opacity="0.35" />
+      <!-- Clouds -->
+      <g class="animate-cloud" fill="#FFFFFF" opacity="0.85">
+        <circle cx="200" cy="130" r="38" />
+        <circle cx="240" cy="120" r="48" />
+        <circle cx="285" cy="132" r="35" />
+        <rect x="195" y="130" width="95" height="38" rx="19" />
+      </g>
+      <g class="animate-cloud" style="animation-delay: 2.5s" fill="#FFFFFF" opacity="0.8">
+        <circle cx="820" cy="100" r="32" />
+        <circle cx="855" cy="92" r="42" />
+        <circle cx="895" cy="104" r="30" />
+        <rect x="815" y="102" width="85" height="32" rx="16" />
+      </g>
+      <!-- Rolling School Hills -->
+      <path d="M0,730 Q360,650 720,730 T1440,710 L1440,900 L0,900 Z" fill="url(#hillGrad)" opacity="0.55" />
+      <path d="M0,780 Q480,720 960,790 T1440,760 L1440,900 L0,900 Z" fill="#6EE7B7" opacity="0.5" />
+    </svg>
+  </div>
+
+  <!-- Global Toast / Status Banner -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Top Global Audio & Navigation Bar -->
+  <header id="global-header" class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b-2 border-sky-200 shadow-sm px-3 sm:px-6 py-2.5">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <!-- Brand Logo -->
+      <button onclick="navigateTo('opening')" class="flex items-center gap-2.5 text-left group focus:outline-none">
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-sky-400 via-indigo-500 to-purple-500 flex items-center justify-center text-white font-cartoon text-xl shadow-md group-hover:scale-105 transition">
+          🎓
+        </div>
+        <div>
+          <div class="font-cartoon text-base sm:text-lg font-bold text-indigo-900 leading-tight">ENGLISH ADVENTURE</div>
+          <div class="text-[11px] sm:text-xs font-bold text-pink-600 tracking-wide">ABOUT ME • SMPN 2 KALIANDA</div>
+        </div>
+      </button>
+
+      <!-- Global Audio Multimedia Controls -->
+      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <!-- Voice Accent Selector -->
+        <select id="voice-select" onchange="updateVoicePreference()" title="Pilih Suara Bahasa Inggris" class="hidden md:block text-xs font-bold bg-sky-50 border-2 border-sky-200 text-sky-900 rounded-xl px-2.5 py-1.5 focus:outline-none focus:border-sky-400">
+          <option value="en-US">🇺🇸 English (US)</option>
+          <option value="en-GB">🇬🇧 English (UK)</option>
+        </select>
+
+        <!-- Replay Last Speech -->
+        <button onclick="replayLastSpeech()" title="Ulangi Suara Terakhir" class="p-2 sm:px-3 sm:py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-800 border-2 border-amber-300 font-bold text-xs flex items-center gap-1 transition">
+          <span>🔁</span><span class="hidden sm:inline">Replay</span>
+        </button>
+
+        <!-- Pause / Resume Speech -->
+        <button id="btn-pause-speech" onclick="togglePauseSpeech()" title="Jeda / Lanjutkan Suara" class="p-2 sm:px-3 sm:py-1.5 rounded-xl bg-purple-100 hover:bg-purple-200 text-purple-800 border-2 border-purple-300 font-bold text-xs flex items-center gap-1 transition">
+          <span id="icon-pause-speech">⏸️</span><span class="hidden sm:inline" id="label-pause-speech">Pause</span>
+        </button>
+
+        <!-- Mute / Unmute All Audio -->
+        <button id="btn-mute-all" onclick="toggleMuteAll()" title="Matikan / Nyalakan Semua Suara" class="p-2 sm:px-3 sm:py-1.5 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-800 border-2 border-rose-300 font-bold text-xs flex items-center gap-1 transition">
+          <span id="icon-mute">🔊</span><span class="hidden sm:inline" id="label-mute">Audio ON</span>
+        </button>
+
+        <!-- Background Music Toggle -->
+        <button id="btn-bgm" onclick="toggleBGM()" title="Musik Latar Ceria" class="p-2 sm:px-3 sm:py-1.5 rounded-xl bg-emerald-100 hover:bg-emerald-200 text-emerald-800 border-2 border-emerald-300 font-bold text-xs flex items-center gap-1 transition">
+          <span id="icon-bgm">🎵</span><span class="hidden sm:inline" id="label-bgm">Musik: OFF</span>
+        </button>
+
+        <!-- Back to Main Menu Quick Button (Shown when inside sub-menus) -->
+        <button id="btn-home-nav" onclick="navigateTo('menu')" class="hidden ml-1 px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm shadow flex items-center gap-1.5 transition">
+          <span>🏠</span><span>Menu Utama</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main id="app-root" class="relative z-10 max-w-7xl mx-auto px-3 sm:px-6 py-6 sm:py-8">
+    <!-- Dynamic Views Rendered Here -->
+  </main>
+
+  <!-- Modal Container (Petunjuk / Rubrik / Feedback) -->
+  <div id="modal-backdrop" class="fixed inset-0 bg-slate-900/55 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div id="modal-box" class="bg-white rounded-3xl border-4 border-sky-200 max-w-2xl w-full max-h-[88vh] overflow-y-auto p-6 sm:p-8 shadow-2xl animate-pop">
+      <!-- Modal Content -->
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. STATE MANAGEMENT & SESSION PERSISTENCE
+    // =========================================================================
+    const APP_STATE = {
+      currentView: 'opening', // opening, menu, materi, simulasi, praktikum, game, lkpd, evaluasi, pengembang
+      isMuted: false,
+      bgmPlaying: false,
+      preferredLang: 'en-US',
+      lastSpokenText: "Hello, students! Welcome to English Adventure. Today, we are going to learn how to introduce ourselves in English. Are you ready? Let's start!",
+      lastSpokenLang: 'en-US',
+      lastSpokenPitch: 1.05,
+      lastSpokenRate: 0.95,
+      // Materi progress
+      activeLesson: 1,
+      lessonQuizAnswers: {},
+      // Simulasi state
+      activeScenario: 0,
+      simStep: 0,
+      simBranchFeedback: null,
+      // Praktikum state
+      activePrakTab: 1,
+      prakCompleteAnswers: {},
+      prakArrangeSelected: [[], [], []],
+      prakBuilder: {
+        name: '',
+        nickname: '',
+        age: '12',
+        origin: 'Kalianda',
+        address: 'Way Urang, Kalianda',
+        school: 'SMPN 2 Kalianda',
+        className: 'VII A',
+        hobby: 'reading books'
+      },
+      // Game state
+      activeGame: 1,
+      totalStars: 0,
+      gameScore: 0,
+      // LKPD state
+      lkpd: {
+        name: '',
+        className: '',
+        number: '',
+        date: new Date().toISOString().split('T')[0],
+        k1: { name: '', age: '', address: '', school: '', className: '', hobby: '' },
+        k2: ['', '', '', '', ''],
+        k3: ['', '', '', '', ''],
+        k4: '',
+        k5Done: false,
+        checked: false
+      },
+      // Evaluasi state
+      evalAnswers: {},
+      evalSubmitted: false,
+      evalTab: 'soal', // 'soal' or 'rubrik'
+      rubricScores: { s1: 4, s2: 4, s3: 4, w1: 4, w2: 4, w3: 4 }
+    };
+
+    // =========================================================================
+    // 2. AUDIO & MULTIMEDIA ENGINE (Web Speech API + Web Audio API Synthesizer)
+    // =========================================================================
+    let audioCtx = null;
+    let bgmInterval = null;
+    let availableVoices = [];
+
+    function initAudioContext() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) {
+          audioCtx = new AudioContextClass();
+        }
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+    }
+
+    function loadVoices() {
+      if ('speechSynthesis' in window) {
+        availableVoices = window.speechSynthesis.getVoices();
+      }
+    }
+    if ('speechSynthesis' in window) {
+      loadVoices();
+      window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+
+    function updateVoicePreference() {
+      const sel = document.getElementById('voice-select');
+      if (sel) {
+        APP_STATE.preferredLang = sel.value;
+        showToast(`Suara diubah ke ${sel.value === 'en-US' ? 'English (US)' : 'English (UK)'}`, 'info');
+      }
+    }
+
+    function speakText(text, lang = 'en-US', pitch = 1.05, rate = 0.92, onEndCallback = null) {
+      APP_STATE.lastSpokenText = text;
+      APP_STATE.lastSpokenLang = lang;
+      APP_STATE.lastSpokenPitch = pitch;
+      APP_STATE.lastSpokenRate = rate;
+
+      if (APP_STATE.isMuted) {
+        showToast('Audio sedang di-Mute. Klik "Audio ON" di atas untuk mendengar.', 'warning');
+        if (onEndCallback) onEndCallback();
+        return;
+      }
+
+      if (!('speechSynthesis' in window)) {
+        showToast('Browser Anda tidak mendukung Text-to-Speech otomatis. Silakan baca teks di layar.', 'warning');
+        if (onEndCallback) onEndCallback();
+        return;
+      }
+
+      try {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        const targetLang = lang === 'en' ? APP_STATE.preferredLang : lang;
+        utterance.lang = targetLang;
+        utterance.pitch = pitch;
+        utterance.rate = rate;
+
+        if (availableVoices.length === 0) loadVoices();
+        const exactVoice = availableVoices.find(v => v.lang.toLowerCase().includes(targetLang.toLowerCase()));
+        const fallbackVoice = availableVoices.find(v => v.lang.toLowerCase().startsWith(targetLang.split('-')[0].toLowerCase()));
+        if (exactVoice) utterance.voice = exactVoice;
+        else if (fallbackVoice) utterance.voice = fallbackVoice;
+
+        utterance.onend = () => {
+          updatePauseButtonUI(false);
+          if (onEndCallback) onEndCallback();
+        };
+        utterance.onerror = () => {
+          updatePauseButtonUI(false);
+          if (onEndCallback) onEndCallback();
+        };
+
+        updatePauseButtonUI(false);
+        window.speechSynthesis.speak(utterance);
+      } catch (e) {
+        console.warn('TTS Error:', e);
+        if (onEndCallback) onEndCallback();
+      }
+    }
+
+    function replayLastSpeech() {
+      if (APP_STATE.lastSpokenText) {
+        speakText(APP_STATE.lastSpokenText, APP_STATE.lastSpokenLang, APP_STATE.lastSpokenPitch, APP_STATE.lastSpokenRate);
+      }
+    }
+
+    function togglePauseSpeech() {
+      if (!('speechSynthesis' in window)) return;
+      if (window.speechSynthesis.speaking) {
+        if (window.speechSynthesis.paused) {
+          window.speechSynthesis.resume();
+          updatePauseButtonUI(false);
+        } else {
+          window.speechSynthesis.pause();
+          updatePauseButtonUI(true);
+        }
+      } else {
+        replayLastSpeech();
+      }
+    }
+
+    function updatePauseButtonUI(isPaused) {
+      const icon = document.getElementById('icon-pause-speech');
+      const label = document.getElementById('label-pause-speech');
+      if (icon && label) {
+        icon.textContent = isPaused ? '▶️' : '⏸️';
+        label.textContent = isPaused ? 'Resume' : 'Pause';
+      }
+    }
+
+    function toggleMuteAll() {
+      APP_STATE.isMuted = !APP_STATE.isMuted;
+      const icon = document.getElementById('icon-mute');
+      const label = document.getElementById('label-mute');
+      const btn = document.getElementById('btn-mute-all');
+
+      if (APP_STATE.isMuted) {
+        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+        stopBGM();
+        icon.textContent = '🔇';
+        label.textContent = 'Muted';
+        btn.classList.replace('bg-rose-100', 'bg-slate-200');
+        btn.classList.replace('text-rose-800', 'text-slate-700');
+      } else {
+        icon.textContent = '🔊';
+        label.textContent = 'Audio ON';
+        btn.classList.replace('bg-slate-200', 'bg-rose-100');
+        btn.classList.replace('text-slate-700', 'text-rose-800');
+        playSFX('click');
+      }
+    }
+
+    // Web Audio API Sound Effects (Correct, Wrong, Click, Fanfare)
+    function playSFX(type) {
+      if (APP_STATE.isMuted) return;
+      initAudioContext();
+      if (!audioCtx) return;
+
+      const now = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      if (type === 'correct') {
+        // Cheerful rising arpeggio chime
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(523.25, now); // C5
+        osc.frequency.setValueAtTime(659.25, now + 0.09); // E5
+        osc.frequency.setValueAtTime(783.99, now + 0.18); // G5
+        osc.frequency.setValueAtTime(1046.5, now + 0.27); // C6
+        gain.gain.setValueAtTime(0.18, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.55);
+        osc.start(now);
+        osc.stop(now + 0.55);
+      } else if (type === 'wrong') {
+        // Gentle low boop
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(260, now);
+        osc.frequency.linearRampToValueAtTime(195, now + 0.28);
+        gain.gain.setValueAtTime(0.16, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+        osc.start(now);
+        osc.stop(now + 0.32);
+      } else if (type === 'fanfare') {
+        // Celebration melody
+        const notes = [523.25, 659.25, 783.99, 1046.5, 783.99, 1046.5];
+        const times = [0, 0.12, 0.24, 0.36, 0.52, 0.66];
+        notes.forEach((freq, idx) => {
+          const o = audioCtx.createOscillator();
+          const g = audioCtx.createGain();
+          o.type = 'triangle';
+          o.connect(g);
+          g.connect(audioCtx.destination);
+          o.frequency.setValueAtTime(freq, now + times[idx]);
+          g.gain.setValueAtTime(0.15, now + times[idx]);
+          g.gain.exponentialRampToValueAtTime(0.001, now + times[idx] + 0.25);
+          o.start(now + times[idx]);
+          o.stop(now + times[idx] + 0.26);
+        });
+      } else {
+        // Soft pop click
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(600, now);
+        gain.gain.setValueAtTime(0.08, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
+        osc.start(now);
+        osc.stop(now + 0.08);
+      }
+    }
+
+    // Gentle Background Music Loop using Web Audio API
+    function toggleBGM() {
+      if (APP_STATE.bgmPlaying) {
+        stopBGM();
+      } else {
+        if (APP_STATE.isMuted) {
+          toggleMuteAll();
+        }
+        startBGM();
+      }
+    }
+
+    function startBGM() {
+      initAudioContext();
+      if (!audioCtx || APP_STATE.bgmPlaying) return;
+      APP_STATE.bgmPlaying = true;
+      updateBGMButtonUI();
+
+      // Playful marimba-like pentatonic school loop
+      const melody = [
+        523.25, 659.25, 783.99, 659.25,
+        587.33, 698.46, 880.00, 698.46,
+        523.25, 659.25, 783.99, 1046.50,
+        880.00, 783.99, 659.25, 587.33
+      ];
+      let step = 0;
+
+      const playNote = () => {
+        if (!APP_STATE.bgmPlaying || APP_STATE.isMuted) return;
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(melody[step % melody.length], now);
+        gain.gain.setValueAtTime(0.032, now); // Very soft background volume
+        gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.38);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.4);
+        step++;
+      };
+
+      playNote();
+      bgmInterval = setInterval(playNote, 450);
+    }
+
+    function stopBGM() {
+      APP_STATE.bgmPlaying = false;
+      if (bgmInterval) {
+        clearInterval(bgmInterval);
+        bgmInterval = null;
+      }
+      updateBGMButtonUI();
+    }
+
+    function updateBGMButtonUI() {
+      const label = document.getElementById('label-bgm');
+      const btn = document.getElementById('btn-bgm');
+      if (label && btn) {
+        label.textContent = APP_STATE.bgmPlaying ? 'Musik: ON' : 'Musik: OFF';
+        if (APP_STATE.bgmPlaying) {
+          btn.classList.add('ring-2', 'ring-emerald-500');
+        } else {
+          btn.classList.remove('ring-2', 'ring-emerald-500');
+        }
+      }
+    }
+
+    function showToast(msg, type = 'info') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+      const toast = document.createElement('div');
+      const colors = {
+        info: 'bg-indigo-600 text-white border-indigo-300',
+        success: 'bg-emerald-600 text-white border-emerald-300',
+        warning: 'bg-amber-500 text-white border-amber-200'
+      };
+      toast.className = `${colors[type] || colors.info} border-2 px-4 py-2.5 rounded-2xl shadow-xl font-bold text-sm animate-pop max-w-xs`;
+      toast.textContent = msg;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transition = 'opacity 0.3s ease';
+        setTimeout(() => toast.remove(), 300);
+      }, 2800);
+    }
+
+    // =========================================================================
+    // 3. 3D-STYLED CUSTOM SVG CHARACTERS (ANDY & BELLA)
+    // =========================================================================
+    function getAndySVG(sizeClass = "w-36 h-36", isSpeaking = false) {
+      return `
+        <svg viewBox="0 0 200 220" class="${sizeClass} ${isSpeaking ? 'animate-talk' : ''} drop-shadow-xl">
+          <defs>
+            <radialGradient id="skinAndy" cx="40%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#FFE4C4" />
+              <stop offset="70%" stop-color="#F5C29B" />
+              <stop offset="100%" stop-color="#D99B72" />
+            </radialGradient>
+            <linearGradient id="hairAndy" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#334155" />
+              <stop offset="100%" stop-color="#0F172A" />
+            </linearGradient>
+            <linearGradient id="shirtGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="100%" stop-color="#E2E8F0" />
+            </linearGradient>
+            <linearGradient id="tieAndy" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#2563EB" />
+              <stop offset="100%" stop-color="#1E3A8A" />
+            </linearGradient>
+          </defs>
+          <!-- Shadow Base -->
+          <ellipse cx="100" cy="208" rx="52" ry="10" fill="rgba(15,23,42,0.18)" />
+          <!-- Body / SMP White Uniform -->
+          <path d="M52,202 C52,155 72,142 100,142 C128,142 148,155 148,202 Z" fill="url(#shirtGrad)" stroke="#CBD5E1" stroke-width="2" />
+          <!-- Collar & Navy SMP Tie -->
+          <polygon points="82,142 100,162 90,170 76,148" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+          <polygon points="118,142 100,162 110,170 124,148" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+          <polygon points="94,156 106,156 109,198 100,205 91,198" fill="url(#tieAndy)" />
+          <!-- OSIS Pocket Badge -->
+          <rect x="115" y="172" width="16" height="18" rx="3" fill="#1D4ED8" />
+          <circle cx="123" cy="181" r="4" fill="#FACC15" />
+          <!-- Neck -->
+          <rect x="88" y="124" width="24" height="24" rx="10" fill="#E5AC84" />
+          <!-- Ears -->
+          <circle cx="48" cy="92" r="12" fill="#F5C29B" />
+          <circle cx="152" cy="92" r="12" fill="#F5C29B" />
+          <!-- 3D Head -->
+          <rect x="52" y="40" width="96" height="94" rx="44" fill="url(#skinAndy)" />
+          <!-- Cheeks -->
+          <ellipse cx="70" cy="102" rx="9" ry="5" fill="#FDA4AF" opacity="0.55" />
+          <ellipse cx="130" cy="102" rx="9" ry="5" fill="#FDA4AF" opacity="0.55" />
+          <!-- Eyes -->
+          <circle cx="78" cy="86" r="8" fill="#1E293B" />
+          <circle cx="80" cy="83" r="3" fill="#FFFFFF" />
+          <circle cx="122" cy="86" r="8" fill="#1E293B" />
+          <circle cx="124" cy="83" r="3" fill="#FFFFFF" />
+          <!-- Eyebrows -->
+          <path d="M68,72 Q78,67 87,72" stroke="#1E293B" stroke-width="3.5" fill="none" stroke-linecap="round" />
+          <path d="M113,72 Q122,67 132,72" stroke="#1E293B" stroke-width="3.5" fill="none" stroke-linecap="round" />
+          <!-- Smile -->
+          <path d="M84,108 Q100,124 116,108" stroke="#9F1239" stroke-width="4" fill="${isSpeaking ? '#FB7185' : 'none'}" stroke-linecap="round" />
+          <!-- Spiky 3D Hair -->
+          <path d="M48,78 C46,35 72,20 102,20 C134,20 156,36 152,78 C146,56 132,50 118,52 C108,42 92,42 82,52 C66,50 54,56 48,78 Z" fill="url(#hairAndy)" />
+          <path d="M78,26 Q98,10 116,24" stroke="#475569" stroke-width="4" fill="none" stroke-linecap="round" />
+        </svg>
+      `;
+    }
+
+    function getBellaSVG(sizeClass = "w-36 h-36", isSpeaking = false) {
+      return `
+        <svg viewBox="0 0 200 220" class="${sizeClass} ${isSpeaking ? 'animate-talk' : ''} drop-shadow-xl">
+          <defs>
+            <radialGradient id="skinBella" cx="40%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#FFE8D6" />
+              <stop offset="75%" stop-color="#F7C9A9" />
+              <stop offset="100%" stop-color="#DDA17A" />
+            </radialGradient>
+            <linearGradient id="hijabBella" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="65%" stop-color="#F1F5F9" />
+              <stop offset="100%" stop-color="#CBD5E1" />
+            </linearGradient>
+            <linearGradient id="uniformBella" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#3B82F6" />
+              <stop offset="100%" stop-color="#1E3A8A" />
+            </linearGradient>
+          </defs>
+          <!-- Shadow Base -->
+          <ellipse cx="100" cy="208" rx="52" ry="10" fill="rgba(15,23,42,0.18)" />
+          <!-- Navy Blue SMP Vest / Uniform -->
+          <path d="M50,202 C50,152 72,140 100,140 C128,140 150,152 150,202 Z" fill="url(#uniformBella)" />
+          <!-- White Hijab / Kerudung SMP -->
+          <path d="M46,92 C46,38 72,22 100,22 C128,22 154,38 154,92 C156,132 146,168 100,174 C54,168 44,132 46,92 Z" fill="url(#hijabBella)" stroke="#CBD5E1" stroke-width="2" />
+          <!-- Cute Pink Hairpin / Brooch -->
+          <circle cx="136" cy="64" r="7" fill="#F472B6" />
+          <circle cx="136" cy="64" r="3" fill="#FEF08A" />
+          <!-- 3D Face -->
+          <rect x="60" y="48" width="80" height="84" rx="38" fill="url(#skinBella)" />
+          <!-- Rosy Cheeks -->
+          <ellipse cx="74" cy="100" rx="9" ry="5" fill="#FB7185" opacity="0.55" />
+          <ellipse cx="126" cy="100" rx="9" ry="5" fill="#FB7185" opacity="0.55" />
+          <!-- Eyes with Lashes -->
+          <circle cx="81" cy="85" r="7.5" fill="#1E293B" />
+          <circle cx="83" cy="82" r="3" fill="#FFFFFF" />
+          <path d="M72,81 L76,83" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round" />
+          <circle cx="119" cy="85" r="7.5" fill="#1E293B" />
+          <circle cx="121" cy="82" r="3" fill="#FFFFFF" />
+          <path d="M128,81 L124,83" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round" />
+          <!-- Eyebrows -->
+          <path d="M72,72 Q81,68 89,72" stroke="#334155" stroke-width="3" fill="none" stroke-linecap="round" />
+          <path d="M111,72 Q119,68 128,72" stroke="#334155" stroke-width="3" fill="none" stroke-linecap="round" />
+          <!-- Sweet Smile -->
+          <path d="M86,106 Q100,121 114,106" stroke="#BE123C" stroke-width="3.8" fill="${isSpeaking ? '#FB7185' : 'none'}" stroke-linecap="round" />
+          <!-- Hijab Chin Pin -->
+          <circle cx="100" cy="144" r="4.5" fill="#EC4899" />
+        </svg>
+      `;
+    }
+
+    function getDeveloperSVG() {
+      return `
+        <svg viewBox="0 0 220 220" class="w-44 h-44 drop-shadow-xl mx-auto">
+          <defs>
+            <linearGradient id="devBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#C084FC" />
+              <stop offset="50%" stop-color="#818CF8" />
+              <stop offset="100%" stop-color="#38BDF8" />
+            </linearGradient>
+            <radialGradient id="skinDev" cx="40%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#FFE8D6" />
+              <stop offset="100%" stop-color="#F3C19D" />
+            </radialGradient>
+            <linearGradient id="hijabDev" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F472B6" />
+              <stop offset="100%" stop-color="#DB2777" />
+            </linearGradient>
+          </defs>
+          <circle cx="110" cy="110" r="102" fill="url(#devBg)" stroke="#FFFFFF" stroke-width="6" />
+          <!-- Blazer / Teacher Attire -->
+          <path d="M48,202 C52,155 76,144 110,144 C144,144 168,155 172,202 Z" fill="#1E293B" />
+          <polygon points="94,145 110,185 126,145" fill="#FDF2F8" />
+          <!-- Hijab -->
+          <path d="M56,95 C56,42 80,26 110,26 C140,26 164,42 164,95 C166,136 154,172 110,178 C66,172 54,136 56,95 Z" fill="url(#hijabDev)" />
+          <!-- Face -->
+          <rect x="70" y="52" width="80" height="84" rx="38" fill="url(#skinDev)" />
+          <!-- Glasses -->
+          <rect x="76" y="78" width="28" height="20" rx="6" fill="rgba(255,255,255,0.25)" stroke="#334155" stroke-width="3" />
+          <rect x="116" y="78" width="28" height="20" rx="6" fill="rgba(255,255,255,0.25)" stroke="#334155" stroke-width="3" />
+          <line x1="104" y1="87" x2="116" y2="87" stroke="#334155" stroke-width="3" />
+          <!-- Eyes -->
+          <circle cx="90" cy="88" r="5" fill="#1E293B" />
+          <circle cx="130" cy="88" r="5" fill="#1E293B" />
+          <!-- Warm Smile -->
+          <path d="M96,112 Q110,124 124,112" stroke="#BE123C" stroke-width="3.5" fill="none" stroke-linecap="round" />
+        </svg>
+      `;
+    }
+
+    // =========================================================================
+    // 4. CURRICULUM CONTENT DATA (MATERI, SIMULASI, PRAKTIKUM, GAME, LKPD, EVALUASI)
+    // =========================================================================
+    const LESSONS_DATA = [
+      {
+        id: 1,
+        title: "LESSON 1: GREETINGS AND EXPRESSIONS",
+        badge: "Salam & Sapaan",
+        color: "from-sky-400 to-blue-500",
+        bgLight: "bg-sky-50 border-sky-200",
+        explanation: "Dalam bahasa Inggris, kita menggunakan ungkapan salam (Greetings) saat bertemu orang lain sesuai waktu dan situasi, serta menanyakan kabar dengan sopan.",
+        items: [
+          { en: "Hello!", id: "Halo!", icon: "👋" },
+          { en: "Hi!", id: "Hai!", icon: "😊" },
+          { en: "Good morning.", id: "Selamat pagi. (00.00 - 12.00)", icon: "🌅" },
+          { en: "Good afternoon.", id: "Selamat siang / sore. (12.00 - 18.00)", icon: "☀️" },
+          { en: "Good evening.", id: "Selamat malam. (18.00 - tidur)", icon: "🌆" },
+          { en: "How are you?", id: "Apa kabarmu?", icon: "💬" },
+          { en: "I am fine, thank you.", id: "Saya baik-baik saja, terima kasih.", icon: "👍" }
+        ],
+        quiz: {
+          question: "Kamu bertemu gurumu di gerbang SMPN 2 Kalianda pada pukul 07.00 pagi. Salam apa yang tepat?",
+          options: ["Good evening.", "Good morning.", "Good night.", "I am fine."],
+          answer: 1,
+          feedback: "Benar! Pukul 07.00 adalah pagi hari, jadi kita mengucapkan 'Good morning.'"
+        }
+      },
+      {
+        id: 2,
+        title: "LESSON 2: INTRODUCING MYSELF",
+        badge: "Memperkenalkan Diri",
+        color: "from-purple-400 to-indigo-500",
+        bgLight: "bg-purple-50 border-purple-200",
+        explanation: "Untuk memperkenalkan diri sendiri dalam bahasa Inggris, kita dapat menyebutkan nama lengkap, nama panggilan, usia, status sebagai pelajar, asal daerah, dan tempat tinggal.",
+        items: [
+          { en: "My name is Andy Pratama.", id: "Nama saya adalah Andy Pratama.", icon: "🪪" },
+          { en: "You can call me Andy.", id: "Kamu bisa memanggil saya Andy.", icon: "🗣️" },
+          { en: "I am twelve years old.", id: "Saya berumur dua belas tahun.", icon: "🎂" },
+          { en: "I am a student.", id: "Saya adalah seorang pelajar.", icon: "🎒" },
+          { en: "I come from Lampung.", id: "Saya berasal dari Lampung.", icon: "🗺️" },
+          { en: "I live in Kalianda.", id: "Saya tinggal di Kalianda.", icon: "🏡" }
+        ],
+        quiz: {
+          question: "Kalimat mana yang digunakan untuk menyebutkan nama panggilanmu?",
+          options: ["I live in Kalianda.", "I am a student.", "You can call me Bella.", "I come from Lampung."],
+          answer: 2,
+          feedback: "Tepat sekali! 'You can call me...' artinya 'Kamu bisa memanggil saya...'."
+        }
+      },
+      {
+        id: 3,
+        title: "LESSON 3: PERSONAL INFORMATION",
+        badge: "Informasi Pribadi",
+        color: "from-pink-400 to-rose-500",
+        bgLight: "bg-pink-50 border-pink-200",
+        explanation: "Berikut adalah kosakata penting tentang identitas diri (Personal Information) yang sering muncul pada kartu pelajar atau formulir biodata.",
+        items: [
+          { en: "Name : Bella Putri", id: "Nama : Bella Putri", icon: "📛" },
+          { en: "Age : 13 years old", id: "Usia / Umur : 13 tahun", icon: "🎈" },
+          { en: "Address : Jalan Kesuma Bangsa, Kalianda", id: "Alamat : Jalan Kesuma Bangsa, Kalianda", icon: "📍" },
+          { en: "School : SMPN 2 Kalianda", id: "Sekolah : SMPN 2 Kalianda", icon: "🏫" },
+          { en: "Class : Seventh Grade (VII A)", id: "Kelas : Kelas Tujuh (VII A)", icon: "📚" },
+          { en: "Nationality : Indonesian", id: "Kewarganegaraan : Indonesia", icon: "🇮🇩" }
+        ],
+        quiz: {
+          question: "Apa arti kata 'Nationality' dalam bahasa Indonesia?",
+          options: ["Alamat rumah", "Kewarganegaraan", "Hobi", "Nama sekolah"],
+          answer: 1,
+          feedback: "Hebat! 'Nationality' berarti Kewarganegaraan (contoh: Indonesian)."
+        }
+      },
+      {
+        id: 4,
+        title: "LESSON 4: ASKING AND ANSWERING QUESTIONS",
+        badge: "Bertanya & Menjawab",
+        color: "from-amber-400 to-orange-500",
+        bgLight: "bg-amber-50 border-amber-200",
+        explanation: "Saat berkenalan dengan teman baru, kita menggunakan kata tanya (Question Words) seperti What, How old, dan Where untuk menanyakan identitas mereka.",
+        items: [
+          { en: "What is your name? — My name is Bella.", id: "Siapa namamu? — Nama saya Bella.", icon: "❓" },
+          { en: "How old are you? — I am thirteen years old.", id: "Berapa umurmu? — Umur saya tiga belas tahun.", icon: "🕯️" },
+          { en: "Where do you live? — I live in Kalianda.", id: "Di mana kamu tinggal? — Saya tinggal di Kalianda.", icon: "🏘️" },
+          { en: "What school do you go to? — I go to SMPN 2 Kalianda.", id: "Kamu bersekolah di mana? — Saya bersekolah di SMPN 2 Kalianda.", icon: "🎓" },
+          { en: "What is your hobby? — My hobby is reading.", id: "Apa hobimu? — Hobi saya membaca.", icon: "⭐" }
+        ],
+        quiz: {
+          question: "Temanmu bertanya: 'Where do you live?' Jawaban yang sesuai adalah...",
+          options: ["My hobby is swimming.", "I live in Way Urang.", "I am twelve years old.", "My name is Rizky."],
+          answer: 1,
+          feedback: "Bagus! 'Where do you live?' menanyakan tempat tinggal, dijawab dengan 'I live in...'."
+        }
+      },
+      {
+        id: 5,
+        title: "LESSON 5: HOBBIES AND INTERESTS",
+        badge: "Hobi & Kegemaran",
+        color: "from-emerald-400 to-teal-500",
+        bgLight: "bg-emerald-50 border-emerald-200",
+        explanation: "Menceritakan hobi membuat perkenalan menjadi lebih menarik! Gunakan 'My hobby is...' (jika satu hobi) atau 'My hobbies are...' (jika lebih dari satu).",
+        items: [
+          { en: "Reading — My hobby is reading books.", id: "Membaca — Hobi saya membaca buku.", icon: "📖" },
+          { en: "Swimming — I like swimming on Sunday.", id: "Berenang — Saya suka berenang di hari Minggu.", icon: "🏊" },
+          { en: "Playing football — Andy likes playing football.", id: "Bermain sepak bola — Andy suka bermain sepak bola.", icon: "⚽" },
+          { en: "Singing — Bella's hobby is singing.", id: "Bernyanyi — Hobi Bella adalah bernyanyi.", icon: "🎤" },
+          { en: "Dancing — She likes traditional dancing.", id: "Menari — Dia suka menari tradisional.", icon: "💃" },
+          { en: "Drawing — My hobby is drawing scenery.", id: "Menggambar — Hobi saya menggambar pemandangan.", icon: "🎨" },
+          { en: "Playing badminton — We like playing badminton.", id: "Bermain bulu tangkis — Kami suka bermain bulu tangkis.", icon: "🏸" }
+        ],
+        quiz: {
+          question: "Jika hobimu lebih dari satu (misalnya membaca dan berenang), kalimat yang benar adalah...",
+          options: ["My hobby is reading and swimming.", "My hobbies are reading and swimming.", "I name is reading.", "You can call me swimming."],
+          answer: 1,
+          feedback: "Benar sekali! Karena lebih dari satu (jamak), kita gunakan 'My hobbies are...'."
+        }
+      },
+      {
+        id: 6,
+        title: "LESSON 6: WRITING ABOUT MYSELF",
+        badge: "Menulis Teks Perkenalan",
+        color: "from-indigo-500 to-purple-600",
+        bgLight: "bg-indigo-50 border-indigo-200",
+        explanation: "Sekarang mari gabungkan semua ungkapan dari Lesson 1 sampai 5 menjadi sebuah paragraf perkenalan diri sederhana yang utuh!",
+        sampleParagraph: [
+          { en: "Hello, friends! Good morning.", id: "Halo, teman-teman! Selamat pagi." },
+          { en: "Let me introduce myself.", id: "Izinkan saya memperkenalkan diri." },
+          { en: "My full name is Bella Putri Maharani, and you can call me Bella.", id: "Nama lengkap saya Bella Putri Maharani, dan kalian bisa memanggil saya Bella." },
+          { en: "I am twelve years old.", id: "Saya berumur dua belas tahun." },
+          { en: "I come from South Lampung, and I live in Kalianda.", id: "Saya berasal dari Lampung Selatan, dan saya tinggal di Kalianda." },
+          { en: "I am a seventh-grade student at SMPN 2 Kalianda.", id: "Saya adalah siswa kelas tujuh di SMPN 2 Kalianda." },
+          { en: "My hobbies are reading books and playing badminton.", id: "Hobi saya adalah membaca buku dan bermain bulu tangkis." },
+          { en: "Nice to meet you!", id: "Senang bertemu dengan kalian!" }
+        ],
+        items: [],
+        quiz: {
+          question: "Apa ungkapan penutup yang sopan setelah memperkenalkan diri di depan kelas?",
+          options: ["Good morning!", "Nice to meet you!", "How old are you?", "Where do you live?"],
+          answer: 1,
+          feedback: "Sempurna! 'Nice to meet you!' (Senang bertemu denganmu!) adalah penutup yang sangat ramah."
+        }
+      }
+    ];
+
+    const SIMULATION_SCENARIOS = [
+      {
+        title: "1. Meeting a New Friend",
+        desc: "Berkenalan dengan teman baru di halaman sekolah SMPN 2 Kalianda.",
+        steps: [
+          { speaker: "Andy", text: "Hello! Good morning. I am Andy.", id: "Halo! Selamat pagi. Saya Andy." },
+          { speaker: "Bella", text: "Hi, Andy! Good morning. My name is Bella.", id: "Hai, Andy! Selamat pagi. Nama saya Bella." },
+          { speaker: "Andy", text: "How are you today, Bella?", id: "Apa kabarmu hari ini, Bella?" }
+        ],
+        choices: [
+          {
+            text: "I am fine, thank you. How about you?",
+            correct: true,
+            replySpeaker: "Andy",
+            replyText: "I am great! Nice to meet you, Bella.",
+            feedback: "Tepat sekali! Itu adalah balasan yang sopan dan ramah saat ditanya kabar."
+          },
+          {
+            text: "My hobby is playing football.",
+            correct: false,
+            replySpeaker: "Andy",
+            replyText: "Oh, that's cool, Bella! But I asked how you are doing.",
+            feedback: "Kurang tepat. Andy menanyakan kabarmu ('How are you?'), sebaiknya jawab dengan 'I am fine, thank you.'"
+          }
+        ]
+      },
+      {
+        title: "2. Introducing Yourself",
+        desc: "Memperkenalkan identitas diri secara lengkap kepada teman sebangku.",
+        steps: [
+          { speaker: "Bella", text: "Hi! Let me introduce myself. My name is Bella.", id: "Hai! Izinkan saya memperkenalkan diri. Nama saya Bella." },
+          { speaker: "Bella", text: "I am twelve years old and I live in Kalianda.", id: "Saya berumur 12 tahun dan tinggal di Kalianda." },
+          { speaker: "Bella", text: "What about you?", id: "Bagaimana denganmu?" }
+        ],
+        choices: [
+          {
+            text: "Hi Bella! My name is Andy. I am 13 years old and I live in Way Urang.",
+            correct: true,
+            replySpeaker: "Bella",
+            replyText: "Awesome! We are neighbors in Kalianda!",
+            feedback: "Luar biasa! Kamu memperkenalkan nama, umur, dan tempat tinggal dengan jelas."
+          },
+          {
+            text: "Good evening, see you tomorrow!",
+            correct: false,
+            replySpeaker: "Bella",
+            replyText: "Wait, we just started talking!",
+            feedback: "Kurang sesuai konteks. Bella memintamu memperkenalkan diri ('What about you?')."
+          }
+        ]
+      },
+      {
+        title: "3. Asking Someone's Name",
+        desc: "Menanyakan nama lengkap dan nama panggilan teman baru.",
+        steps: [
+          { speaker: "Andy", text: "Excuse me, what is your full name?", id: "Permisi, siapa nama lengkapmu?" },
+          { speaker: "Bella", text: "My full name is Bella Putri Maharani.", id: "Nama lengkap saya Bella Putri Maharani." },
+          { speaker: "Andy", text: "How can I call you?", id: "Bagaimana saya bisa memanggilmu?" }
+        ],
+        choices: [
+          {
+            text: "You can call me Bella.",
+            correct: true,
+            replySpeaker: "Andy",
+            replyText: "Okay, Bella! That is a lovely name.",
+            feedback: "Benar! Gunakan 'You can call me...' untuk menyebutkan nama panggilan."
+          },
+          {
+            text: "I come from South Lampung.",
+            correct: false,
+            replySpeaker: "Andy",
+            replyText: "Haha, I mean your nickname!",
+            feedback: "Kurang tepat. Pertanyaan 'How can I call you?' menanyakan nama panggilan."
+          }
+        ]
+      },
+      {
+        title: "4. Talking About Hobbies",
+        desc: "Berdiskusi tentang hobi dan kegiatan favorit saat waktu luang.",
+        steps: [
+          { speaker: "Bella", text: "Andy, what do you like to do in your free time?", id: "Andy, apa yang suka kamu lakukan di waktu luang?" },
+          { speaker: "Andy", text: "My hobbies are playing football and drawing.", id: "Hobi saya bermain sepak bola dan menggambar." },
+          { speaker: "Andy", text: "What is your hobby, Bella?", id: "Apa hobimu, Bella?" }
+        ],
+        choices: [
+          {
+            text: "My hobby is reading storybooks and singing.",
+            correct: true,
+            replySpeaker: "Andy",
+            replyText: "Wow, reading and singing are wonderful hobbies!",
+            feedback: "Hebat! Kamu menyebutkan hobi dalam bahasa Inggris dengan sangat baik."
+          },
+          {
+            text: "I am a student of SMPN 2 Kalianda.",
+            correct: false,
+            replySpeaker: "Andy",
+            replyText: "Yes, we study at the same school, but what is your hobby?",
+            feedback: "Kurang tepat. Andy menanyakan tentang hobi ('What is your hobby?')."
+          }
+        ]
+      },
+      {
+        title: "5. Talking About School",
+        desc: "Berbicara tentang sekolah dan kelas di SMPN 2 Kalianda.",
+        steps: [
+          { speaker: "Andy", text: "What school do you go to?", id: "Kamu bersekolah di mana?" },
+          { speaker: "Bella", text: "I go to SMPN 2 Kalianda. I am in Class VII A.", id: "Saya bersekolah di SMPN 2 Kalianda. Saya di kelas VII A." },
+          { speaker: "Bella", text: "Are you in seventh grade too?", id: "Apakah kamu juga kelas tujuh?" }
+        ],
+        choices: [
+          {
+            text: "Yes, I am! I am in Class VII B at SMPN 2 Kalianda.",
+            correct: true,
+            replySpeaker: "Bella",
+            replyText: "Let's study English together during break time!",
+            feedback: "Sempurna! Jawaban sesuai dengan pertanyaan tentang kelas dan sekolah."
+          },
+          {
+            text: "I am fine, thank you.",
+            correct: false,
+            replySpeaker: "Bella",
+            replyText: "Oh, I asked if you are in seventh grade!",
+            feedback: "Kurang tepat. Pertanyaan diawali 'Are you...?' sehingga dijawab 'Yes, I am' atau 'No, I am not'."
+          }
+        ]
+      }
+    ];
+
+    // Games Data
+    const GAME1_PAIRS = [
+      { id: 1, en: "Good morning", id: "Selamat pagi" },
+      { id: 2, en: "I live in", id: "Saya tinggal di" },
+      { id: 3, en: "How old are you?", id: "Berapa umurmu?" },
+      { id: 4, en: "Playing badminton", id: "Bermain bulu tangkis" },
+      { id: 5, en: "Nationality", id: "Kewarganegaraan" },
+      { id: 6, en: "Nice to meet you", id: "Senang bertemu denganmu" }
+    ];
+
+    const GAME2_CLUES = [
+      {
+        clues: ["I am 13 years old.", "I love playing football and drawing.", "I am a boy student at SMPN 2 Kalianda."],
+        options: ["Bella", "Andy", "Mrs. Hanny", "Rina"],
+        answer: "Andy"
+      },
+      {
+        clues: ["I wear a white hijab with my SMP uniform.", "My hobbies are reading books and singing.", "I live in Kalianda."],
+        options: ["Andy", "Budi", "Bella", "Dimas"],
+        answer: "Bella"
+      },
+      {
+        clues: ["I teach English at SMPN 2 Kalianda.", "I created this English Adventure media.", "My name starts with 'Hanny'."],
+        options: ["Mrs. Hanny Rahma", "Bella Putri", "Andy Pratama", "Mr. Joko"],
+        answer: "Mrs. Hanny Rahma"
+      }
+    ];
+
+    const GAME3_SENTENCES = [
+      { words: ["My", "name", "is", "Andy"], target: "My name is Andy" },
+      { words: ["I", "live", "in", "Kalianda"], target: "I live in Kalianda" },
+      { words: ["What", "is", "your", "hobby?"], target: "What is your hobby?" },
+      { words: ["I", "am", "a", "student"], target: "I am a student" }
+    ];
+
+    const GAME4_VOCAB = [
+      { q: "What is the English of 'Alamat'?", opts: ["Age", "Address", "Hobby", "School"], ans: "Address" },
+      { q: "What is the English of 'Berenang'?", opts: ["Singing", "Reading", "Swimming", "Dancing"], ans: "Swimming" },
+      { q: "Complete: 'You can ___ me Bella.'", opts: ["live", "call", "come", "old"], ans: "call" },
+      { q: "What is 'Selamat sore' in English?", opts: ["Good morning", "Good night", "Good afternoon", "Good evening"], ans: "Good afternoon" },
+      { q: "Complete: 'I ___ from Lampung.'", opts: ["come", "name", "hobby", "age"], ans: "come" }
+    ];
+
+    const GAME5_STAR_QUIZ = [
+      { level: 1, stars: 1, q: "How do you greet someone at 08:00 AM?", opts: ["Good evening", "Good morning", "Good night", "Goodbye"], ans: "Good morning" },
+      { level: 2, stars: 2, q: "Which sentence tells your age?", opts: ["I live in Kalianda.", "I am twelve years old.", "My name is Rani.", "I like drawing."], ans: "I am twelve years old." },
+      { level: 3, stars: 3, q: "A: 'Where do you come from?' — B: '___'", opts: ["I come from South Lampung.", "I am 13 years old.", "My hobby is reading.", "I go to SMPN 2 Kalianda."], ans: "I come from South Lampung." },
+      { level: 4, stars: 4, q: "Choose the correct sentence:", opts: ["My hobbies is swimming.", "My hobby are swimming.", "My hobby is swimming.", "My hobbies am swimming."], ans: "My hobby is swimming." },
+      { level: 5, stars: 5, q: "A: 'How do you do?' — B: '___'", opts: ["I am fine.", "How do you do?", "I live in Kalianda.", "You are welcome."], ans: "How do you do?" }
+    ];
+
+    // 20 Evaluation Questions (10 MC, 5 True/False, 5 Fill-in)
+    const EVALUATION_QUESTIONS = [
+      // 1-10: Multiple Choice
+      {
+        id: 1, type: 'mc',
+        question: "Rina meets her English teacher at 07.15 in the morning. What should she say?",
+        options: ["Good evening, Ma'am.", "Good morning, Ma'am.", "Good afternoon, Ma'am.", "Goodbye, Ma'am."],
+        answer: "Good morning, Ma'am.",
+        explanation: "Pukul 07.15 pagi menggunakan sapaan 'Good morning'."
+      },
+      {
+        id: 2, type: 'mc',
+        question: "Andy: 'Hello! How are you?' — Bella: '___'",
+        options: ["My name is Bella.", "I am fine, thank you.", "I live in Kalianda.", "Nice to meet you."],
+        answer: "I am fine, thank you.",
+        explanation: "Pertanyaan 'How are you?' menanyakan kabar, dijawab dengan 'I am fine, thank you.'"
+      },
+      {
+        id: 3, type: 'mc',
+        question: "'My full name is Ahmad Fauzan. You can ___ me Fauzan.'",
+        options: ["live", "come", "call", "go"],
+        answer: "call",
+        explanation: "Ungkapan untuk menyebut nama panggilan adalah 'You can call me...'."
+      },
+      {
+        id: 4, type: 'mc',
+        question: "Which question is used to ask about someone's age?",
+        options: ["Where do you live?", "What is your name?", "How old are you?", "What is your hobby?"],
+        answer: "How old are you?",
+        explanation: "'How old are you?' artinya 'Berapa umurmu?'."
+      },
+      {
+        id: 5, type: 'mc',
+        question: "Siti: 'Where do you live?' — Budi: '___'",
+        options: ["I live in Way Urang, Kalianda.", "I am thirteen years old.", "My hobby is playing football.", "I am a student."],
+        answer: "I live in Way Urang, Kalianda.",
+        explanation: "'Where do you live?' menanyakan alamat/tempat tinggal ('I live in...')."
+      },
+      {
+        id: 6, type: 'mc',
+        question: "Look at the word: 'NATIONALITY'. What does it mean in Indonesian?",
+        options: ["Alamat", "Usia", "Kewarganegaraan", "Kegemaran"],
+        answer: "Kewarganegaraan",
+        explanation: "Nationality berarti kewarganegaraan (contoh: Indonesian)."
+      },
+      {
+        id: 7, type: 'mc',
+        question: "Dina likes books very much. She reads every day. Her hobby is ___.",
+        options: ["swimming", "reading", "dancing", "singing"],
+        answer: "reading",
+        explanation: "Suka membaca buku berarti hobinya adalah 'reading'."
+      },
+      {
+        id: 8, type: 'mc',
+        question: "'I ___ from Lampung, and I ___ in Kalianda.'",
+        options: ["live - come", "come - live", "call - am", "am - come"],
+        answer: "come - live",
+        explanation: "'I come from...' (Saya berasal dari...) dan 'I live in...' (Saya tinggal di...)."
+      },
+      {
+        id: 9, type: 'mc',
+        question: "What is the best closing expression after introducing yourself?",
+        options: ["How are you?", "Good morning!", "Nice to meet you!", "What is your name?"],
+        answer: "Nice to meet you!",
+        explanation: "'Nice to meet you!' (Senang bertemu denganmu!) digunakan untuk menutup perkenalan."
+      },
+      {
+        id: 10, type: 'mc',
+        question: "Bella has two hobbies: singing and drawing. Which sentence is correct?",
+        options: ["My hobby is singing and drawing.", "My hobbies are singing and drawing.", "My hobbies is singing and drawing.", "My hobby am singing and drawing."],
+        answer: "My hobbies are singing and drawing.",
+        explanation: "Karena hobinya lebih dari satu (jamak), gunakan 'My hobbies are...'."
+      },
+      // 11-15: True or False
+      {
+        id: 11, type: 'tf',
+        question: "TRUE or FALSE: We say 'Good afternoon' at 08.00 PM (malam hari).",
+        options: ["True (Benar)", "False (Salah)"],
+        answer: "False (Salah)",
+        explanation: "Salah. Pada pukul 08.00 malam (PM) kita mengucapkan 'Good evening', bukan 'Good afternoon'."
+      },
+      {
+        id: 12, type: 'tf',
+        question: "TRUE or FALSE: 'I am a seventh-grade student' means 'Saya adalah siswa kelas tujuh'.",
+        options: ["True (Benar)", "False (Salah)"],
+        answer: "True (Benar)",
+        explanation: "Benar! 'Seventh-grade student' artinya siswa kelas tujuh SMP."
+      },
+      {
+        id: 13, type: 'tf',
+        question: "TRUE or FALSE: To ask someone's hobby, we say 'Where do you go to school?'",
+        options: ["True (Benar)", "False (Salah)"],
+        answer: "False (Salah)",
+        explanation: "Salah. Untuk menanyakan hobi kita menggunakan 'What is your hobby?'."
+      },
+      {
+        id: 14, type: 'tf',
+        question: "TRUE or FALSE: 'Playing badminton' means 'Bermain bulu tangkis'.",
+        options: ["True (Benar)", "False (Salah)"],
+        answer: "True (Benar)",
+        explanation: "Benar! Badminton dalam bahasa Indonesia adalah bulu tangkis."
+      },
+      {
+        id: 15, type: 'tf',
+        question: "TRUE or FALSE: In English, 'Address' means 'Umur'.",
+        options: ["True (Benar)", "False (Salah)"],
+        answer: "False (Salah)",
+        explanation: "Salah. 'Address' berarti Alamat, sedangkan Umur adalah 'Age'."
+      },
+      // 16-20: Sentence Completion (Options)
+      {
+        id: 16, type: 'fill',
+        question: "Complete the sentence: 'Hello! My ___ is Andy Pratama.'",
+        options: ["name", "age", "hobby", "school"],
+        answer: "name",
+        explanation: "'My name is Andy Pratama' artinya 'Nama saya Andy Pratama'."
+      },
+      {
+        id: 17, type: 'fill',
+        question: "Complete the sentence: 'I am twelve ___ old.'",
+        options: ["year", "years", "class", "live"],
+        answer: "years",
+        explanation: "Untuk umur lebih dari 1 tahun, gunakan bentuk jamak 'years' ('twelve years old')."
+      },
+      {
+        id: 18, type: 'fill',
+        question: "Complete the sentence: 'What ___ do you go to? — I go to SMPN 2 Kalianda.'",
+        options: ["hobby", "name", "school", "from"],
+        answer: "school",
+        explanation: "'What school do you go to?' menanyakan nama sekolah."
+      },
+      {
+        id: 19, type: 'fill',
+        question: "Complete the sentence: 'Nice to ___ you, Bella!'",
+        options: ["meet", "live", "call", "fine"],
+        answer: "meet",
+        explanation: "Ungkapan yang benar adalah 'Nice to meet you'."
+      },
+      {
+        id: 20, type: 'fill',
+        question: "Complete the sentence: 'My hobby is ___ football in the yard.'",
+        options: ["play", "playing", "plays", "played"],
+        answer: "playing",
+        explanation: "Setelah 'My hobby is...', kata kerja aktivitas menggunakan bentuk -ing ('playing')."
+      }
+    ];
+
+    // =========================================================================
+    // 5. NAVIGATION & VIEW ROUTING
+    // =========================================================================
+    function navigateTo(view) {
+      playSFX('click');
+      APP_STATE.currentView = view;
+      const homeBtn = document.getElementById('btn-home-nav');
+      if (homeBtn) {
+        if (view === 'opening' || view === 'menu') {
+          homeBtn.classList.add('hidden');
+        } else {
+          homeBtn.classList.remove('hidden');
+        }
+      }
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function startLearningAdventure() {
+      initAudioContext();
+      playSFX('fanfare');
+      navigateTo('menu');
+      setTimeout(() => {
+        speakText(
+          "Hello, students! Welcome to English Adventure. Today, we are going to learn how to introduce ourselves in English. Are you ready? Let's start!",
+          'en-US',
+          1.08,
+          0.95
+        );
+      }, 300);
+    }
+
+    function renderApp() {
+      const root = document.getElementById('app-root');
+      if (!root) return;
+
+      switch (APP_STATE.currentView) {
+        case 'opening':
+          root.innerHTML = renderOpeningPage();
+          break;
+        case 'menu':
+          root.innerHTML = renderMainMenu();
+          break;
+        case 'materi':
+          root.innerHTML = renderMateriPage();
+          break;
+        case 'simulasi':
+          root.innerHTML = renderSimulasiPage();
+          break;
+        case 'praktikum':
+          root.innerHTML = renderPraktikumPage();
+          break;
+        case 'game':
+          root.innerHTML = renderGamePage();
+          break;
+        case 'lkpd':
+          root.innerHTML = renderLKPDPage();
+          break;
+        case 'evaluasi':
+          root.innerHTML = renderEvaluasiPage();
+          break;
+        case 'pengembang':
+          root.innerHTML = renderPengembangPage();
+          break;
+        default:
+          root.innerHTML = renderOpeningPage();
+      }
+    }
+
+    // =========================================================================
+    // 6. VIEW RENDERERS
+    // =========================================================================
+
+    // --- A. OPENING PAGE ---
+    function renderOpeningPage() {
+      return `
+        <div class="animate-pop max-w-5xl mx-auto">
+          <!-- School Ribbon Badge -->
+          <div class="flex justify-center mb-4">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border-2 border-indigo-200 shadow-sm text-indigo-800 font-bold text-xs sm:text-sm">
+              <span>🏫</span><span>SMPN 2 KALIANDA • BAHASA INGGRIS KELAS VII (FASE D)</span>
+            </span>
+          </div>
+
+          <!-- Hero Card -->
+          <div class="card-3d rounded-[2.2rem] p-6 sm:p-10 text-center relative overflow-hidden">
+            <!-- Decorative Pastel Blobs -->
+            <div class="absolute -top-12 -left-12 w-40 h-40 bg-sky-300/30 rounded-full blur-xl"></div>
+            <div class="absolute -bottom-12 -right-12 w-48 h-48 bg-pink-300/30 rounded-full blur-xl"></div>
+
+            <!-- Big 3D Title -->
+            <h1 class="font-cartoon text-4xl sm:text-6xl md:text-7xl font-bold text-blue-600 title-3d tracking-wide mb-2">
+              ENGLISH ADVENTURE
+            </h1>
+            <h2 class="font-cartoon text-2xl sm:text-4xl font-bold text-pink-500 subtitle-3d mb-3">
+              ABOUT ME
+            </h2>
+            <div class="inline-block bg-gradient-to-r from-amber-300 via-yellow-300 to-amber-300 text-amber-950 font-cartoon font-bold text-sm sm:text-lg px-6 py-2 rounded-2xl border-2 border-amber-400 shadow-md mb-6">
+              ✨ LET'S INTRODUCE OURSELVES! ✨
+            </div>
+
+            <!-- Characters & Welcome Speech Bubble -->
+            <div class="grid grid-cols-1 md:grid-cols-3 items-center gap-4 my-4">
+              <!-- Andy -->
+              <div class="flex flex-col items-center animate-float">
+                ${getAndySVG("w-36 h-40 sm:w-44 sm:h-48")}
+                <span class="mt-1 px-4 py-1 rounded-full bg-sky-100 border-2 border-sky-300 text-sky-900 font-cartoon font-bold text-sm">
+                  👦 Andy (Class VII)
+                </span>
+              </div>
+
+              <!-- Welcome Narration Box -->
+              <div class="bg-gradient-to-b from-indigo-50 to-purple-50 border-3 border-indigo-200 rounded-3xl p-5 shadow-inner relative">
+                <div class="text-xs font-extrabold uppercase tracking-wider text-indigo-500 mb-1.5">🎙️ Welcome Narration</div>
+                <p class="text-slate-700 font-bold text-sm sm:text-base italic leading-relaxed mb-3">
+                  "Hello, students! Welcome to English Adventure. Today, we are going to learn how to introduce ourselves in English. Are you ready? Let's start!"
+                </p>
+                <button onclick="speakText('Hello, students! Welcome to English Adventure. Today, we are going to learn how to introduce ourselves in English. Are you ready? Let\'s start!', 'en-US', 1.08, 0.95)"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm shadow transition">
+                  <span>🔊</span><span>Dengarkan Narasi Pembuka</span>
+                </button>
+              </div>
+
+              <!-- Bella -->
+              <div class="flex flex-col items-center animate-float-delay">
+                ${getBellaSVG("w-36 h-40 sm:w-44 sm:h-48")}
+                <span class="mt-1 px-4 py-1 rounded-full bg-pink-100 border-2 border-pink-300 text-pink-900 font-cartoon font-bold text-sm">
+                  👧 Bella (Class VII)
+                </span>
+              </div>
+            </div>
+
+            <!-- Primary Action Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mt-6">
+              <button onclick="startLearningAdventure()"
+                class="btn-3d px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-400 via-teal-500 to-emerald-500 text-white font-cartoon text-xl sm:text-2xl font-bold flex items-center gap-3">
+                <span>🚀</span><span>START LEARNING</span>
+              </button>
+
+              <button onclick="openPetunjukModal()"
+                class="btn-3d px-6 py-4 rounded-2xl bg-gradient-to-r from-amber-400 to-orange-400 text-amber-950 font-cartoon text-lg font-bold flex items-center gap-2">
+                <span>📖</span><span>PETUNJUK</span>
+              </button>
+
+              <button onclick="navigateTo('pengembang')"
+                class="btn-3d px-6 py-4 rounded-2xl bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-cartoon text-lg font-bold flex items-center gap-2">
+                <span>👩‍🏫</span><span>PROFIL PENGEMBANG</span>
+              </button>
+            </div>
+
+            <!-- Footer Credits -->
+            <div class="mt-7 pt-4 border-t border-slate-200/80 text-xs sm:text-sm text-slate-600 font-semibold">
+              Dikembangkan oleh <span class="text-indigo-700 font-bold">Hanny Rahma Hesarani, S.Pd., M.Pd.</span> • Guru Bahasa Inggris SMPN 2 Kalianda
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function openPetunjukModal() {
+      playSFX('click');
+      const modal = document.getElementById('modal-backdrop');
+      const box = document.getElementById('modal-box');
+      box.innerHTML = `
+        <div class="flex items-center justify-between border-b-2 border-sky-100 pb-3 mb-4">
+          <h3 class="font-cartoon text-2xl font-bold text-indigo-900 flex items-center gap-2">
+            <span>📖</span><span>PETUNJUK PENGGUNAAN MPI</span>
+          </h3>
+          <button onclick="closeModal()" class="w-9 h-9 rounded-full bg-rose-100 hover:bg-rose-200 text-rose-700 font-bold">✕</button>
+        </div>
+        <div class="space-y-3 text-sm sm:text-base text-slate-700">
+          <div class="p-3.5 rounded-2xl bg-sky-50 border border-sky-200 flex gap-3">
+            <span class="text-2xl">1️⃣</span>
+            <div><strong>Mulai Belajar:</strong> Klik tombol <b>START LEARNING</b> untuk masuk ke Menu Utama yang berisi 7 menu pembelajaran interaktif.</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-purple-50 border border-purple-200 flex gap-3">
+            <span class="text-2xl">2️⃣</span>
+            <div><strong>Fitur Audio & Pelafalan:</strong> Klik ikon speaker <b>(🔊)</b> pada setiap kosakata, kalimat, maupun dialog Andy & Bella untuk mendengarkan pelafalan bahasa Inggris yang benar.</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 flex gap-3">
+            <span class="text-2xl">3️⃣</span>
+            <div><strong>Urutan Belajar Disarankan:</strong> Pelajari <b>MATERI</b> → Coba <b>SIMULASI</b> percakapan → Berlatih di <b>PRAKTIKUM</b> → Bermain di <b>GAME</b> → Kerjakan <b>LKPD</b> → Uji kemampuan di <b>EVALUASI</b>.</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200 flex gap-3">
+            <span class="text-2xl">4️⃣</span>
+            <div><strong>Navigasi Mudah:</strong> Gunakan tombol <b>Menu Utama</b> di bagian atas kapan saja untuk berpindah menu tanpa kehilangan progres jawabanmu selama sesi belajar.</div>
+          </div>
+        </div>
+        <div class="mt-6 text-right">
+          <button onclick="closeModal()" class="btn-3d px-6 py-2.5 rounded-xl bg-indigo-600 text-white font-cartoon font-bold">
+            Saya Mengerti! 👍
+          </button>
+        </div>
+      `;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('modal-backdrop');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    // --- B. MAIN MENU ---
+    function renderMainMenu() {
+      const menus = [
+        { id: 'materi', title: '1. MATERI', sub: '6 Lessons Lengkap + Audio', icon: '📚', grad: 'from-sky-400 to-blue-500', bg: 'bg-sky-50 border-sky-200' },
+        { id: 'simulasi', title: '2. SIMULASI', sub: 'Dialog Interaktif Andy & Bella', icon: '💬', grad: 'from-purple-400 to-indigo-500', bg: 'bg-purple-50 border-purple-200' },
+        { id: 'praktikum', title: '3. PRAKTIKUM', sub: '5 Aktivitas Listening & Speaking', icon: '🎙️', grad: 'from-emerald-400 to-teal-500', bg: 'bg-emerald-50 border-emerald-200' },
+        { id: 'game', title: '4. GAME', sub: '5 Edu-Games Seru & Skor', icon: '🎮', grad: 'from-amber-400 to-orange-500', bg: 'bg-amber-50 border-amber-200' },
+        { id: 'lkpd', title: '5. LKPD', sub: 'Lembar Kerja Siswa Digital', icon: '📝', grad: 'from-pink-400 to-rose-500', bg: 'bg-pink-50 border-pink-200' },
+        { id: 'evaluasi', title: '6. EVALUASI', sub: '20 Soal + Nilai Otomatis & Rubrik', icon: '🏆', grad: 'from-indigo-500 to-violet-600', bg: 'bg-indigo-50 border-indigo-200' },
+        { id: 'pengembang', title: '7. PENGEMBANG', sub: 'Profil Guru & Referensi', icon: '👩‍🏫', grad: 'from-cyan-500 to-sky-600', bg: 'bg-cyan-50 border-cyan-200' }
+      ];
+
+      return `
+        <div class="animate-pop max-w-6xl mx-auto space-y-6">
+          <!-- Welcome Header & Learning Objectives -->
+          <div class="card-3d rounded-3xl p-5 sm:p-7">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+              <div class="flex items-center gap-4">
+                <div class="hidden sm:block">${getAndySVG("w-20 h-20")}</div>
+                <div>
+                  <span class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-extrabold">FASE D • KELAS VII SMP</span>
+                  <h2 class="font-cartoon text-2xl sm:text-3xl font-bold text-slate-800 mt-1">MENU UTAMA: ABOUT ME</h2>
+                  <p class="text-slate-600 text-sm sm:text-base font-medium">Pilih petualangan belajar bahasa Inggrismu hari ini bersama Andy & Bella!</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="openObjectivesModal()" class="btn-3d px-4 py-2.5 rounded-2xl bg-yellow-300 hover:bg-yellow-400 text-amber-950 font-cartoon font-bold text-sm flex items-center gap-2">
+                  <span>🎯</span><span>Tujuan Pembelajaran</span>
+                </button>
+                <button onclick="navigateTo('opening')" class="px-4 py-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm">
+                  ⬅️ Halaman Awal
+                </button>
+              </div>
+            </div>
+
+            <!-- Compact 6 Learning Objectives Pills -->
+            <div class="mt-4 pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs font-bold text-slate-700">
+              <div class="bg-sky-50 px-3 py-2 rounded-xl border border-sky-100">✅ 1. Memahami ungkapan salam & perkenalan</div>
+              <div class="bg-purple-50 px-3 py-2 rounded-xl border border-purple-100">✅ 2. Mengidentifikasi informasi pribadi dalam teks</div>
+              <div class="bg-pink-50 px-3 py-2 rounded-xl border border-pink-100">✅ 3. Menggunakan kosakata identitas diri</div>
+              <div class="bg-amber-50 px-3 py-2 rounded-xl border border-amber-100">✅ 4. Bertanya & menjawab tentang identitas diri</div>
+              <div class="bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-100">✅ 5. Memperkenalkan diri secara lisan</div>
+              <div class="bg-indigo-50 px-3 py-2 rounded-xl border border-indigo-100">✅ 6. Menulis teks pendek tentang diri sendiri</div>
+            </div>
+          </div>
+
+          <!-- 7 Main Menu Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
+            ${menus.map(m => `
+              <button onclick="navigateTo('${m.id}')" class="card-3d card-3d-hover rounded-3xl p-5 text-left flex flex-col justify-between group focus:outline-none">
+                <div>
+                  <div class="w-16 h-16 rounded-2xl bg-gradient-to-br ${m.grad} text-white text-3xl flex items-center justify-center shadow-lg mb-4 group-hover:scale-110 transition-transform">
+                    ${m.icon}
+                  </div>
+                  <h3 class="font-cartoon text-xl font-bold text-slate-800 group-hover:text-indigo-700 transition">${m.title}</h3>
+                  <p class="text-slate-600 text-sm font-semibold mt-1">${m.sub}</p>
+                </div>
+                <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-extrabold text-indigo-600">
+                  <span>BUKA MENU</span>
+                  <span class="w-7 h-7 rounded-full bg-indigo-100 flex items-center justify-center group-hover:translate-x-1 transition">➔</span>
+                </div>
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function openObjectivesModal() {
+      playSFX('click');
+      const modal = document.getElementById('modal-backdrop');
+      const box = document.getElementById('modal-box');
+      box.innerHTML = `
+        <div class="flex items-center justify-between border-b-2 border-amber-100 pb-3 mb-4">
+          <h3 class="font-cartoon text-2xl font-bold text-indigo-900">🎯 TUJUAN PEMBELAJARAN (FASE D)</h3>
+          <button onclick="closeModal()" class="w-9 h-9 rounded-full bg-rose-100 text-rose-700 font-bold">✕</button>
+        </div>
+        <p class="text-sm text-slate-600 mb-3 font-semibold">Setelah menggunakan Media Pembelajaran Interaktif ini, peserta didik kelas VII SMP diharapkan mampu:</p>
+        <ol class="space-y-2.5 text-sm sm:text-base font-bold text-slate-700 list-decimal pl-5">
+          <li>Memahami ungkapan salam dan perkenalan dalam bahasa Inggris.</li>
+          <li>Mengidentifikasi informasi pribadi dalam teks perkenalan.</li>
+          <li>Menggunakan kosakata tentang identitas diri dengan tepat.</li>
+          <li>Mengajukan dan menjawab pertanyaan tentang identitas diri.</li>
+          <li>Memperkenalkan diri secara lisan dengan bahasa Inggris sederhana.</li>
+          <li>Menulis teks pendek tentang diri sendiri.</li>
+        </ol>
+        <div class="mt-6 text-right">
+          <button onclick="closeModal()" class="btn-3d px-6 py-2.5 rounded-xl bg-indigo-600 text-white font-cartoon font-bold">Tutup</button>
+        </div>
+      `;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    // --- C. MENU MATERI (6 LESSONS) ---
+    function renderMateriPage() {
+      const lesson = LESSONS_DATA.find(l => l.id === APP_STATE.activeLesson) || LESSONS_DATA[0];
+      const userQuizAns = APP_STATE.lessonQuizAnswers[lesson.id];
+
+      return `
+        <div class="animate-pop max-w-6xl mx-auto space-y-6">
+          <!-- Header Banner -->
+          <div class="card-3d rounded-3xl p-5 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs font-extrabold">MENU 1 • MATERI PEMBELAJARAN</span>
+              <h2 class="font-cartoon text-2xl sm:text-3xl font-bold text-slate-800 mt-1">ABOUT ME: 6 INTERACTIVE LESSONS</h2>
+            </div>
+            <button onclick="navigateTo('menu')" class="btn-3d px-4 py-2.5 rounded-2xl bg-indigo-600 text-white font-cartoon font-bold text-sm">
+              🏠 Kembali ke Menu Utama
+            </button>
+          </div>
+
+          <!-- Lesson Selector Pills -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+            ${LESSONS_DATA.map(l => `
+              <button onclick="selectLesson(${l.id})"
+                class="p-3 rounded-2xl font-cartoon font-bold text-xs sm:text-sm text-left transition border-2 ${
+                  l.id === lesson.id
+                    ? `bg-gradient-to-r ${l.color} text-white border-white shadow-lg scale-[1.02]`
+                    : 'bg-white/90 text-slate-700 border-slate-200 hover:border-indigo-300'
+                }">
+                <div class="opacity-85 text-[11px]">Lesson ${l.id}</div>
+                <div class="truncate">${l.badge}</div>
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Active Lesson Content Card -->
+          <div class="card-3d rounded-3xl p-6 sm:p-8 space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-slate-100 pb-4">
+              <div>
+                <span class="px-3 py-1 rounded-full bg-gradient-to-r ${lesson.color} text-white text-xs font-extrabold">${lesson.badge}</span>
+                <h3 class="font-cartoon text-2xl sm:text-3xl font-bold text-slate-800 mt-2">${lesson.title}</h3>
+              </div>
+              <button onclick="speakText('${lesson.explanation.replace(/'/g, "\\'")}', 'id-ID', 1.0, 0.95)"
+                class="btn-3d px-4 py-2.5 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-900 border-2 border-amber-300 font-bold text-xs sm:text-sm flex items-center gap-2">
+                <span>🔊</span><span>Dengarkan Penjelasan (ID)</span>
+              </button>
+            </div>
+
+            <!-- Indonesian Explanation -->
+            <div class="p-4 sm:p-5 rounded-2xl ${lesson.bgLight} border-2 flex items-start gap-3">
+              <span class="text-2xl">💡</span>
+              <p class="text-slate-800 font-semibold text-sm sm:text-base leading-relaxed">${lesson.explanation}</p>
+            </div>
+
+            <!-- Lesson Items Grid OR Lesson 6 Model Paragraph -->
+            ${lesson.id !== 6 ? `
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                ${lesson.items.map(item => `
+                  <div class="p-4 rounded-2xl bg-white border-2 border-slate-100 hover:border-indigo-300 shadow-sm flex items-center justify-between gap-3 transition group">
+                    <div class="flex items-center gap-3.5">
+                      <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-2xl flex items-center justify-center shrink-0 group-hover:scale-110 transition">
+                        ${item.icon}
+                      </div>
+                      <div>
+                        <div class="font-cartoon text-base sm:text-lg font-bold text-indigo-900">${item.en}</div>
+                        <div class="text-xs sm:text-sm font-semibold text-slate-500">${item.id}</div>
+                      </div>
+                    </div>
+                    <button onclick="speakText('${item.en.replace(/'/g, "\\'")}', 'en-US', 1.05, 0.9)"
+                      title="Dengarkan Pelafalan Inggris"
+                      class="w-11 h-11 rounded-2xl bg-sky-500 hover:bg-sky-600 text-white flex items-center justify-center shadow shrink-0 active:scale-95 transition">
+                      🔊
+                    </button>
+                  </div>
+                `).join('')}
+              </div>
+            ` : `
+              <div class="space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h4 class="font-cartoon text-lg font-bold text-indigo-900">📄 Contoh Teks Perkenalan Diri (Model Text):</h4>
+                  <button onclick="speakLesson6All()" class="btn-3d px-4 py-2 rounded-xl bg-emerald-500 text-white font-bold text-xs sm:text-sm flex items-center gap-2">
+                    <span>🔊</span><span>Bacakan Seluruh Paragraf</span>
+                  </button>
+                </div>
+                <div class="bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 border-2 border-indigo-200 rounded-3xl p-5 sm:p-6 space-y-3">
+                  ${lesson.sampleParagraph.map(line => `
+                    <div class="flex items-center justify-between gap-3 bg-white/80 p-3 rounded-2xl border border-indigo-100">
+                      <div>
+                        <div class="font-bold text-indigo-950 text-sm sm:text-base">${line.en}</div>
+                        <div class="text-xs text-slate-500 font-semibold">${line.id}</div>
+                      </div>
+                      <button onclick="speakText('${line.en.replace(/'/g, "\\'")}', 'en-US', 1.08, 0.92)"
+                        class="w-9 h-9 rounded-xl bg-indigo-100 hover:bg-indigo-200 text-indigo-800 flex items-center justify-center shrink-0">
+                        🔊
+                      </button>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            `}
+
+            <!-- Mini Practice Check inside each Lesson -->
+            <div class="mt-6 pt-6 border-t-2 border-dashed border-slate-200">
+              <div class="bg-gradient-to-r from-amber-50 to-yellow-50 border-2 border-amber-200 rounded-3xl p-5">
+                <div class="font-cartoon text-lg font-bold text-amber-900 mb-2">⚡ Latihan Singkat (Quick Check)</div>
+                <p class="font-bold text-slate-800 text-sm sm:text-base mb-3">${lesson.quiz.question}</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  ${lesson.quiz.options.map((opt, idx) => {
+                    let btnStyle = "bg-white hover:bg-indigo-50 border-slate-200 text-slate-800";
+                    if (userQuizAns !== undefined) {
+                      if (idx === lesson.quiz.answer) btnStyle = "bg-emerald-500 text-white border-emerald-600";
+                      else if (idx === userQuizAns) btnStyle = "bg-rose-500 text-white border-rose-600";
+                    }
+                    return `
+                      <button onclick="answerLessonQuiz(${lesson.id}, ${idx})"
+                        class="p-3 rounded-2xl border-2 font-bold text-sm text-left transition ${btnStyle}">
+                        ${String.fromCharCode(65 + idx)}. ${opt}
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+                ${userQuizAns !== undefined ? `
+                  <div class="mt-3 p-3 rounded-2xl ${userQuizAns === lesson.quiz.answer ? 'bg-emerald-100 text-emerald-900' : 'bg-rose-100 text-rose-900'} font-bold text-sm">
+                    ${userQuizAns === lesson.quiz.answer ? '🎉 ' + lesson.quiz.feedback : '❌ Belum tepat! Coba perhatikan pilihan yang berwarna hijau.'}
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+
+            <!-- Prev / Next Lesson Controls -->
+            <div class="flex items-center justify-between pt-2">
+              <button onclick="selectLesson(${Math.max(1, lesson.id - 1)})" ${lesson.id === 1 ? 'disabled' : ''}
+                class="px-5 py-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 font-bold text-sm text-slate-700">
+                ⬅️ Lesson Sebelumnya
+              </button>
+              <button onclick="selectLesson(${Math.min(6, lesson.id + 1)})" ${lesson.id === 6 ? 'disabled' : ''}
+                class="btn-3d px-5 py-2.5 rounded-2xl bg-indigo-600 text-white disabled:opacity-40 font-bold text-sm">
+                Lesson Berikutnya ➡️
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function selectLesson(id) {
+      playSFX('click');
+      APP_STATE.activeLesson = id;
+      renderApp();
+    }
+
+    function speakLesson6All() {
+      const l6 = LESSONS_DATA.find(l => l.id === 6);
+      const fullText = l6.sampleParagraph.map(s => s.en).join(' ');
+      speakText(fullText, 'en-US', 1.08, 0.92);
+    }
+
+    function answerLessonQuiz(lessonId, idx) {
+      const lesson = LESSONS_DATA.find(l => l.id === lessonId);
+      APP_STATE.lessonQuizAnswers[lessonId] = idx;
+      if (idx === lesson.quiz.answer) {
+        playSFX('correct');
+      } else {
+        playSFX('wrong');
+      }
+      renderApp();
+    }
+
+    // --- D. MENU SIMULASI (INTERACTIVE BRANCHING DIALOGUE) ---
+    function renderSimulasiPage() {
+      const scen = SIMULATION_SCENARIOS[APP_STATE.activeScenario];
+      const currentSpeaker = scen.steps[APP_STATE.simStep]?.speaker || (APP_STATE.simBranchFeedback?.replySpeaker || '');
+
+      return `
+        <div class="animate-pop max-w-6xl mx-auto space-y-6">
+          <!-- Header -->
+          <div class="card-3d rounded-3xl p-5 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-extrabold">MENU 2 • SIMULASI PERCAKAPAN</span>
+              <h2 class="font-cartoon text-2xl sm:text-3xl font-bold text-slate-800 mt-1">INTERACTIVE DIALOGUE: ANDY & BELLA</h2>
+            </div>
+            <button onclick="navigateTo('menu')" class="btn-3d px-4 py-2.5 rounded-2xl bg-indigo-600 text-white font-cartoon font-bold text-sm">
+              🏠 Kembali ke Menu Utama
+            </button>
+          </div>
+
+          <!-- Scenario Selector Tabs -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
+            ${SIMULATION_SCENARIOS.map((s, idx) => `
+              <button onclick="selectScenario(${idx})"
+                class="p-3 rounded-2xl font-cartoon font-bold text-xs sm:text-sm text-left border-2 transition ${
+                  idx === APP_STATE.activeScenario
+                    ? 'bg-gradient-to-r from-purple-500 to-indigo-600 text-white border-white shadow-lg'
+                    : 'bg-white/90 text-slate-700 border-slate-200 hover:border-purple-300'
+                }">
+                ${s.title}
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Stage & Dialogue Arena -->
+          <div class="card-3d rounded-3xl p-6 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-slate-100">
+              <div>
+                <h3 class="font-cartoon text-xl sm:text-2xl font-bold text-indigo-900">${scen.title}</h3>
+                <p class="text-slate-600 text-sm font-semibold">${scen.desc}</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="playFullScenario()" class="btn-3d px-4 py-2 rounded-xl bg-emerald-500 text-white font-bold text-xs sm:text-sm flex items-center gap-1.5">
+                  <span>▶️</span><span>Play Dialog</span>
+                </button>
+                <button onclick="togglePauseSpeech()" class="px-3.5 py-2 rounded-xl bg-amber-100 text-amber-900 font-bold text-xs sm:text-sm">
+                  ⏸️ Pause
+                </button>
+                <button onclick="resetScenario()" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs sm:text-sm">
+                  🔄 Replay
+                </button>
+              </div>
+            </div>
+
+            <!-- Visual Characters + Chat Bubbles -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-6">
+              <!-- Andy Left -->
+              <div class="lg:col-span-3 flex flex-col items-center">
+                ${getAndySVG("w-32 h-36 sm:w-40 sm:h-44", currentSpeaker === 'Andy')}
+                <span class="mt-2 px-3 py-1 rounded-full bg-sky-100 text-sky-900 font-cartoon font-bold text-sm">Andy</span>
+              </div>
+
+              <!-- Chat Stream Center -->
+              <div class="lg:col-span-6 space-y-3 bg-slate-50/90 border-2 border-slate-200/80 rounded-3xl p-4 sm:p-5">
+                ${scen.steps.map((st, idx) => {
+                  const isAndy = st.speaker === 'Andy';
+                  return `
+                    <div class="flex ${isAndy ? 'justify-start' : 'justify-end'}">
+                      <div class="max-w-[88%] p-3.5 rounded-2xl shadow-sm border-2 ${
+                        isAndy
+                          ? 'bg-sky-100/90 border-sky-300 text-sky-950 rounded-bl-none'
+                          : 'bg-pink-100/90 border-pink-300 text-pink-950 rounded-br-none'
+                      }">
+                        <div class="flex items-center justify-between gap-3 mb-1">
+                          <span class="text-xs font-extrabold uppercase tracking-wider ${isAndy ? 'text-sky-700' : 'text-pink-700'}">${st.speaker}</span>
+                          <button onclick="speakCharacterLine('${st.speaker}', '${st.text.replace(/'/g, "\\'")}')"
+                            class="text-xs px-2 py-0.5 rounded-lg bg-white/80 hover:bg-white font-bold shadow-sm">
+                            🔊 Dengarkan
+                          </button>
+                        </div>
+                        <div class="font-bold text-sm sm:text-base">${st.text}</div>
+                        <div class="text-xs opacity-75 mt-0.5">${st.id}</div>
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+
+                <!-- Interactive Branching Choice Prompt -->
+                <div class="pt-3 border-t-2 border-dashed border-slate-300">
+                  <div class="text-xs font-extrabold text-indigo-700 uppercase mb-2">🎯 Giliranmu! Pilih respons percakapan yang tepat:</div>
+                  <div class="space-y-2">
+                    ${scen.choices.map((ch, cIdx) => `
+                      <button onclick="chooseSimBranch(${cIdx})"
+                        class="w-full p-3 rounded-2xl border-2 text-left font-bold text-sm transition flex items-center justify-between gap-2 ${
+                          APP_STATE.simBranchFeedback?.choiceIdx === cIdx
+                            ? (ch.correct ? 'bg-emerald-500 text-white border-emerald-600' : 'bg-rose-500 text-white border-rose-600')
+                            : 'bg-white hover:bg-indigo-50 border-indigo-200 text-slate-800'
+                        }">
+                        <span>"${ch.text}"</span>
+                        <span>➔</span>
+                      </button>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <!-- Branch Result & Character Reply -->
+                ${APP_STATE.simBranchFeedback ? `
+                  <div class="mt-3 p-4 rounded-2xl border-2 animate-pop ${
+                    APP_STATE.simBranchFeedback.correct
+                      ? 'bg-emerald-50 border-emerald-300 text-emerald-950'
+                      : 'bg-amber-50 border-amber-300 text-amber-950'
+                  }">
+                    <div class="font-extrabold text-sm mb-1">
+                      ${APP_STATE.simBranchFeedback.correct ? '🌟 Respons Tepat!' : '💡 Coba Lagi Yuk!'}
+                    </div>
+                    <p class="text-xs sm:text-sm font-semibold mb-2">${APP_STATE.simBranchFeedback.feedback}</p>
+                    <div class="p-2.5 rounded-xl bg-white/90 border border-slate-200 text-xs sm:text-sm font-bold text-indigo-900">
+                      ${APP_STATE.simBranchFeedback.replySpeaker}: "${APP_STATE.simBranchFeedback.replyText}"
+                    </div>
+                  </div>
+                ` : ''}
+              </div>
+
+              <!-- Bella Right -->
+              <div class="lg:col-span-3 flex flex-col items-center">
+                ${getBellaSVG("w-32 h-36 sm:w-40 sm:h-44", currentSpeaker === 'Bella')}
+                <span class="mt-2 px-3 py-1 rounded-full bg-pink-100 text-pink-900 font-cartoon font-bold text-sm">Bella</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function selectScenario(idx) {
+      playSFX('click');
+      APP_STATE.activeScenario = idx;
+      APP_STATE.simStep = 0;
+      APP_STATE.simBranchFeedback = null;
+      renderApp();
+    }
+
+    function resetScenario() {
+      playSFX('click');
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      APP_STATE.simBranchFeedback = null;
+      renderApp();
+    }
+
+    function speakCharacterLine(speaker, text) {
+      // Andy has slightly lower pitch, Bella has slightly higher pitch
+      const pitch = speaker === 'Andy' ? 0.92 : 1.22;
+      speakText(text, 'en-US', pitch, 0.94);
+    }
+
+    function playFullScenario() {
+      const scen = SIMULATION_SCENARIOS[APP_STATE.activeScenario];
+      let idx = 0;
+      function nextLine() {
+        if (idx >= scen.steps.length) return;
+        const line = scen.steps[idx];
+        const pitch = line.speaker === 'Andy' ? 0.92 : 1.22;
+        idx++;
+        speakText(line.text, 'en-US', pitch, 0.94, () => {
+          setTimeout(nextLine, 350);
+        });
+      }
+      nextLine();
+    }
+
+    function chooseSimBranch(choiceIdx) {
+      const scen = SIMULATION_SCENARIOS[APP_STATE.activeScenario];
+      const choice = scen.choices[choiceIdx];
+      APP_STATE.simBranchFeedback = { ...choice, choiceIdx };
+      if (choice.correct) {
+        playSFX('correct');
+      } else {
+        playSFX('wrong');
+      }
+      speakCharacterLine(choice.replySpeaker, choice.replyText);
+      renderApp();
+    }
+
+    // --- E. MENU PRAKTIKUM (5 PRACTICE ACTIVITIES) ---
+    function renderPraktikumPage() {
+      const tab = APP_STATE.activePrakTab;
+      const tabs = [
+        { id: 1, title: "1. Listen & Repeat", icon: "🎧" },
+        { id: 2, title: "2. Complete Sentences", icon: "✍️" },
+        { id: 3, title: "3. Arrange Words", icon: "🧩" },
+        { id: 4, title: "4. My Self-Intro", icon: "🪪" },
+        { id: 5, title: "5. Speaking Practice", icon: "🎤" }
+      ];
+
+      return `
+        <div class="animate-pop max-w-6xl mx-auto space-y-6">
+          <div class="card-3d rounded-3xl p-5 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold">MENU 3 • PRAKTIKUM BAHASA INGGRIS</span>
+              <h2 class="font-cartoon text-2xl sm:text-3xl font-bold text-slate-800 mt-1">HANDS-ON ENGLISH PRACTICE</h2>
+            </div>
+            <button onclick="navigateTo('menu')" class="btn-3d px-4 py-2.5 rounded-2xl bg-indigo-600 text-white font-cartoon font-bold text-sm">
+              🏠 Kembali ke Menu Utama
+            </button>
+          </div>
+
+          <!-- 5 Activity Tabs -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+            ${tabs.map(t => `
+              <button onclick="setPrakTab(${t.id})"
+                class="p-3 rounded-2xl font-cartoon font-bold text-xs sm:text-sm border-2 transition flex items-center justify-center gap-2 ${
+                  tab === t.id
+                    ? 'bg-gradient-to-r from-emerald-500 to-teal-600 text-white border-white shadow-lg'
+                    : 'bg-white/90 text-slate-700 border-slate-200 hover:border-emerald-300'
+                }">
+                <span>${t.icon}</span><span>${t.title}</span>
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Active Praktikum Content -->
+          <div class="card-3d rounded-3xl p-6 sm:p-8">
+            ${tab === 1 ? renderPrakListenRepeat() : ''}
+            ${tab === 2 ? renderPrakComplete() : ''}
+            ${tab === 3 ? renderPrakArrange() : ''}
+            ${tab === 4 ? renderPrakBuilder() : ''}
+            ${tab === 5 ? renderPrakSpeaking() : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    function setPrakTab(id) {
+      playSFX('click');
+      APP_STATE.activePrakTab = id;
+      renderApp();
+    }
+
+    // Activity 1: Listen & Repeat
+    function renderPrakListenRepeat() {
+      const phrases = [
+        "Hello, my name is Andy.",
+        "Nice to meet you!",
+        "I am twelve years old.",
+        "I live in Kalianda, South Lampung.",
+        "I am a student of SMPN 2 Kalianda.",
+        "My hobbies are reading and playing badminton."
+      ];
+      return `
+        <div class="space-y-4">
+          <h3 class="font-cartoon text-2xl font-bold text-emerald-900">🎧 Activity 1: LISTEN AND REPEAT</h3>
+          <p class="text-slate-600 font-semibold text-sm sm:text-base">
+            <strong>Petunjuk:</strong> Klik tombol <b>Dengarkan</b>, perhatikan pelafalannya, lalu ucapkan kembali dengan suara lantang dan jelas!
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            ${phrases.map((p, idx) => `
+              <div class="p-4 rounded-2xl bg-emerald-50/70 border-2 border-emerald-200 flex items-center justify-between gap-3">
+                <div>
+                  <span class="text-xs font-extrabold text-emerald-700">Phrase #${idx + 1}</span>
+                  <div class="font-cartoon text-base sm:text-lg font-bold text-slate-800">${p}</div>
+                </div>
+                <button onclick="speakText('${p.replace(/'/g, "\\'")}', 'en-US', 1.05, 0.88); playSFX('click')"
+                  class="btn-3d px-4 py-2.5 rounded-xl bg-emerald-500 text-white font-bold text-xs sm:text-sm shrink-0">
+                  🔊 Dengarkan
+                </button>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // Activity 2: Complete the Sentences
+    function renderPrakComplete() {
+      const items = [
+        { id: 'c1', pre: "Good morning! My", post: "is Bella Putri.", ans: "name", hint: "nama" },
+        { id: 'c2', pre: "You can", post: "me Bella.", ans: "call", hint: "memanggil" },
+        { id: 'c3', pre: "I am thirteen", post: "old.", ans: "years", hint: "tahun (jamak)" },
+        { id: 'c4', pre: "I", post: "in Kalianda.", ans: "live", hint: "tinggal" },
+        { id: 'c5', pre: "My", post: "is reading books.", ans: "hobby", hint: "hobi" }
+      ];
+      return `
+        <div class="space-y-4">
+          <h3 class="font-cartoon text-2xl font-bold text-emerald-900">✍️ Activity 2: COMPLETE THE SENTENCES</h3>
+          <p class="text-slate-600 font-semibold text-sm sm:text-base">
+            <strong>Petunjuk:</strong> Lengkapi kalimat perkenalan di bawah ini dengan kata bahasa Inggris yang tepat, lalu klik <b>Periksa Jawaban</b>.
+          </p>
+          <div class="space-y-3">
+            ${items.map((it, idx) => {
+              const val = APP_STATE.prakCompleteAnswers[it.id] || '';
+              const isChecked = APP_STATE.prakCompleteChecked;
+              const isRight = val.trim().toLowerCase() === it.ans;
+              return `
+                <div class="p-4 rounded-2xl bg-slate-50 border-2 ${isChecked ? (isRight ? 'border-emerald-400 bg-emerald-50' : 'border-rose-300 bg-rose-50') : 'border-slate-200'} flex flex-wrap items-center gap-2 text-sm sm:text-base font-bold">
+                  <span class="text-indigo-700">${idx + 1}.</span>
+                  <span>${it.pre}</span>
+                  <input type="text" value="${val}" oninput="APP_STATE.prakCompleteAnswers['${it.id}'] = this.value"
+                    placeholder="(${it.hint})"
+                    class="px-3 py-1.5 rounded-xl border-2 border-indigo-300 bg-white text-indigo-900 w-32 text-center focus:outline-none focus:border-indigo-500" />
+                  <span>${it.post}</span>
+                  ${isChecked ? `<span class="ml-auto text-xs font-extrabold ${isRight ? 'text-emerald-700' : 'text-rose-700'}">${isRight ? '✅ Benar!' : '❌ Jawaban: ' + it.ans}</span>` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+          <div class="flex gap-3 pt-2">
+            <button onclick="APP_STATE.prakCompleteChecked = true; playSFX('correct'); renderApp()"
+              class="btn-3d px-6 py-3 rounded-2xl bg-emerald-500 text-white font-cartoon font-bold">
+              ✅ Periksa Jawaban
+            </button>
+            <button onclick="APP_STATE.prakCompleteAnswers = {}; APP_STATE.prakCompleteChecked = false; renderApp()"
+              class="px-5 py-3 rounded-2xl bg-slate-200 text-slate-700 font-bold text-sm">
+              🔄 Reset
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // Activity 3: Arrange the Words
+    const PRAK_ARRANGE_DATA = [
+      { bank: ["is", "My", "Andy", "name"], target: "My name is Andy" },
+      { bank: ["from", "I", "Lampung", "come"], target: "I come from Lampung" },
+      { bank: ["are", "How", "you?", "old"], target: "How old are you?" }
+    ];
+
+    function renderPrakArrange() {
+      return `
+        <div class="space-y-5">
+          <h3 class="font-cartoon text-2xl font-bold text-emerald-900">🧩 Activity 3: ARRANGE THE WORDS</h3>
+          <p class="text-slate-600 font-semibold text-sm sm:text-base">
+            <strong>Petunjuk:</strong> Klik kata-kata acak di bawah ini secara berurutan untuk menyusun kalimat perkenalan yang benar!
+          </p>
+          ${PRAK_ARRANGE_DATA.map((item, qIdx) => {
+            const chosen = APP_STATE.prakArrangeSelected[qIdx] || [];
+            const builtSentence = chosen.join(' ');
+            const isComplete = chosen.length === item.bank.length;
+            const isCorrect = builtSentence === item.target;
+
+            return `
+              <div class="p-4 rounded-2xl bg-indigo-50/70 border-2 border-indigo-200 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-xs text-indigo-700 uppercase">Kalimat #${qIdx + 1}</span>
+                  <button onclick="APP_STATE.prakArrangeSelected[${qIdx}] = []; renderApp()" class="text-xs font-bold text-rose-600 hover:underline">Reset Kalimat</button>
+                </div>
+                <!-- Built Output Box -->
+                <div class="min-h-[48px] p-3 rounded-xl bg-white border-2 border-dashed border-indigo-300 flex flex-wrap items-center gap-2 font-cartoon text-base text-indigo-950">
+                  ${chosen.length === 0 ? '<span class="text-slate-400 text-sm font-sans">Klik kata di bawah untuk menyusun kalimat...</span>' : chosen.map(w => `<span class="px-3 py-1 rounded-lg bg-indigo-600 text-white shadow-sm">${w}</span>`).join('')}
+                </div>
+                <!-- Word Bank -->
+                <div class="flex flex-wrap gap-2">
+                  ${item.bank.map(word => {
+                    const alreadyUsed = chosen.includes(word);
+                    return `
+                      <button onclick="pickArrangeWord(${qIdx}, '${word}')" ${alreadyUsed ? 'disabled' : ''}
+                        class="px-4 py-2 rounded-xl font-bold text-sm border-2 transition ${
+                          alreadyUsed
+                            ? 'bg-slate-200 text-slate-400 border-slate-200 cursor-not-allowed'
+                            : 'bg-amber-200 hover:bg-amber-300 text-amber-950 border-amber-400 shadow-sm'
+                        }">
+                        ${word}
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+                ${isComplete ? `
+                  <div class="p-2.5 rounded-xl font-bold text-sm ${isCorrect ? 'bg-emerald-100 text-emerald-900' : 'bg-rose-100 text-rose-900'}">
+                    ${isCorrect ? '🎉 Hebat! Susunan kalimat benar: "' + builtSentence + '"' : '❌ Urutan masih kurang tepat. Klik "Reset Kalimat" untuk mencoba lagi.'}
+                  </div>
+                ` : ''}
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function pickArrangeWord(qIdx, word) {
+      playSFX('click');
+      if (!APP_STATE.prakArrangeSelected[qIdx]) APP_STATE.prakArrangeSelected[qIdx] = [];
+      APP_STATE.prakArrangeSelected[qIdx].push(word);
+      const item = PRAK_ARRANGE_DATA[qIdx];
+      if (APP_STATE.prakArrangeSelected[qIdx].length === item.bank.length) {
+        if (APP_STATE.prakArrangeSelected[qIdx].join(' ') === item.target) {
+          playSFX('correct');
+          speakText(item.target, 'en-US', 1.05, 0.95);
+        } else {
+          playSFX('wrong');
+        }
+      }
+      renderApp();
+    }
+
+    // Activity 4: My Self-Introduction Generator
+    function renderPrakBuilder() {
+      const b = APP_STATE.prakBuilder;
+      const displayName = b.name.trim() || "Rizky Pratama";
+      const displayNick = b.nickname.trim() || "Rizky";
+      const generatedText = `Hello, everyone! Good morning. Let me introduce myself. My full name is ${displayName}, and you can call me ${displayNick}. I am ${b.age || '12'} years old. I come from ${b.origin || 'Kalianda'}, and I live in ${b.address || 'Way Urang, Kalianda'}. I am a student of ${b.school || 'SMPN 2 Kalianda'} in Class ${b.className || 'VII A'}. My hobby is ${b.hobby || 'reading books'}. Nice to meet you!`;
+
+      return `
+        <div class="space-y-5">
+          <h3 class="font-cartoon text-2xl font-bold text-emerald-900">🪪 Activity 4: MY SELF-INTRODUCTION BUILDER</h3>
+          <p class="text-slate-600 font-semibold text-sm sm:text-base">
+            <strong>Petunjuk:</strong> Isilah biodatamu di bawah ini, maka aplikasi akan otomatis membuat teks perkenalan bahasa Inggrismu beserta suaranya!
+          </p>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- Form Inputs -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-slate-50 p-4 rounded-2xl border-2 border-slate-200">
+              <div>
+                <label class="text-xs font-extrabold text-slate-600">Full Name (Nama Lengkap)</label>
+                <input type="text" value="${b.name}" oninput="APP_STATE.prakBuilder.name = this.value; updateBuilderPreview()"
+                  placeholder="Contoh: Siti Aisyah" class="w-full mt-1 px-3 py-2 rounded-xl border-2 border-slate-300 text-sm font-bold" />
+              </div>
+              <div>
+                <label class="text-xs font-extrabold text-slate-600">Nickname (Nama Panggilan)</label>
+                <input type="text" value="${b.nickname}" oninput="APP_STATE.prakBuilder.nickname = this.value; updateBuilderPreview()"
+                  placeholder="Contoh: Aisyah" class="w-full mt-1 px-3 py-2 rounded-xl border-2 border-slate-300 text-sm font-bold" />
+              </div>
+              <div>
+                <label class="text-xs font-extrabold text-slate-600">Age (Umur)</label>
+                <input type="text" value="${b.age}" oninput="APP_STATE.prakBuilder.age = this.value; updateBuilderPreview()"
+                  class="w-full mt-1 px-3 py-2 rounded-xl border-2 border-slate-300 text-sm font-bold" />
+              </div>
+              <div>
+                <label class="text-xs font-extrabold text-slate-600">Class (Kelas)</label>
+                <input type="text" value="${b.className}" oninput="APP_STATE.prakBuilder.className = this.value; updateBuilderPreview()"
+                  class="w-full mt-1 px-3 py-2 rounded-xl border-2 border-slate-300 text-sm font-bold" />
+              </div>
+              <div>
+                <label class="text-xs font-extrabold text-slate-600">Origin (Asal Daerah)</label>
+                <input type="text" value="${b.origin}" oninput="APP_STATE.prakBuilder.origin = this.value; updateBuilderPreview()"
+                  class="w-full mt-1 px-3 py-2 rounded-xl border-2 border-slate-300 text-sm font-bold" />
+              </div>
+              <div>
+                <label class="text-xs font-extrabold text-slate-600">Address (Alamat Tinggal)</label>
+                <input type="text" value="${b.address}" oninput="APP_STATE.prakBuilder.address = this.value; updateBuilderPreview()"
+                  class="w-full mt-1 px-3 py-2 rounded-xl border-2 border-slate-300 text-sm font-bold" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="text-xs font-extrabold text-slate-600">Hobby (Hobi dalam Bahasa Inggris)</label>
+                <input type="text" value="${b.hobby}" oninput="APP_STATE.prakBuilder.hobby = this.value; updateBuilderPreview()"
+                  placeholder="Contoh: reading books and swimming" class="w-full mt-1 px-3 py-2 rounded-xl border-2 border-slate-300 text-sm font-bold" />
+              </div>
+            </div>
+
+            <!-- Live Generated Speech Card -->
+            <div class="bg-gradient-to-br from-indigo-50 to-purple-50 border-2 border-indigo-200 rounded-3xl p-5 flex flex-col justify-between">
+              <div>
+                <div class="text-xs font-extrabold text-indigo-600 uppercase mb-2">✨ Hasil Teks Perkenalanmu:</div>
+                <p id="builder-output-text" class="font-bold text-slate-800 text-sm sm:text-base leading-relaxed bg-white p-4 rounded-2xl border border-indigo-100 shadow-sm">
+                  "${generatedText}"
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-2.5 mt-4">
+                <button onclick="speakBuilderText()" class="btn-3d px-5 py-2.5 rounded-xl bg-indigo-600 text-white font-bold text-xs sm:text-sm flex items-center gap-2">
+                  <span>🔊</span><span>Bacakan Teks Saya</span>
+                </button>
+                <button onclick="copyBuilderText()" class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 border-2 border-indigo-200 text-indigo-800 font-bold text-xs sm:text-sm">
+                  📋 Salin Teks
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function updateBuilderPreview() {
+      const b = APP_STATE.prakBuilder;
+      const displayName = b.name.trim() || "Rizky Pratama";
+      const displayNick = b.nickname.trim() || "Rizky";
+      const el = document.getElementById('builder-output-text');
+      if (el) {
+        el.textContent = `"Hello, everyone! Good morning. Let me introduce myself. My full name is ${displayName}, and you can call me ${displayNick}. I am ${b.age || '12'} years old. I come from ${b.origin || 'Kalianda'}, and I live in ${b.address || 'Way Urang, Kalianda'}. I am a student of ${b.school || 'SMPN 2 Kalianda'} in Class ${b.className || 'VII A'}. My hobby is ${b.hobby || 'reading books'}. Nice to meet you!"`;
+      }
+    }
+
+    function speakBuilderText() {
+      const el = document.getElementById('builder-output-text');
+      if (el) {
+        speakText(el.textContent.replace(/"/g, ''), 'en-US', 1.05, 0.92);
+      }
+    }
+
+    function copyBuilderText() {
+      const el = document.getElementById('builder-output-text');
+      if (!el) return;
+      const temp = document.createElement('textarea');
+      temp.value = el.textContent.replace(/"/g, '');
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      showToast('Teks perkenalan berhasil disalin!', 'success');
+    }
+
+    // Activity 5: Speaking Practice with Microphone (Web Speech Recognition + Fallback)
+    let isRecordingSpeech = false;
+    function renderPrakSpeaking() {
+      const hasSpeechRec = ('SpeechRecognition' in window) || ('webkitSpeechRecognition' in window);
+      return `
+        <div class="space-y-5">
+          <h3 class="font-cartoon text-2xl font-bold text-emerald-900">🎤 Activity 5: SPEAKING PRACTICE</h3>
+          <p class="text-slate-600 font-semibold text-sm sm:text-base">
+            <strong>Petunjuk:</strong> Tekan tombol mikrofon di bawah, lalu ucapkan kalimat target dalam bahasa Inggris dengan jelas!
+          </p>
+
+          <div class="bg-gradient-to-r from-sky-50 to-indigo-50 border-2 border-sky-200 rounded-3xl p-5 sm:p-6 text-center space-y-4">
+            <div class="text-xs font-extrabold text-sky-700 uppercase">🎯 Target Kalimat yang Diucapkan:</div>
+            <div id="speaking-target" class="font-cartoon text-xl sm:text-2xl font-bold text-indigo-950">
+              "Hello, my name is Bella and I live in Kalianda."
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-2">
+              <button onclick="setSpeakingTarget('Hello, my name is Bella and I live in Kalianda.')" class="px-3 py-1.5 rounded-xl bg-white border border-sky-300 text-xs font-bold">Target 1</button>
+              <button onclick="setSpeakingTarget('Good morning! I am twelve years old.')" class="px-3 py-1.5 rounded-xl bg-white border border-sky-300 text-xs font-bold">Target 2</button>
+              <button onclick="setSpeakingTarget('My hobby is reading books. Nice to meet you!')" class="px-3 py-1.5 rounded-xl bg-white border border-sky-300 text-xs font-bold">Target 3</button>
+              <button onclick="speakText(document.getElementById('speaking-target').textContent.replace(/\"/g,''), 'en-US', 1.05, 0.9)" class="px-3 py-1.5 rounded-xl bg-amber-200 text-amber-950 text-xs font-bold">🔊 Dengar Contoh</button>
+            </div>
+
+            <div class="pt-2">
+              <button id="btn-mic-start" onclick="startSpeakingRecognition()"
+                class="btn-3d px-7 py-4 rounded-2xl bg-gradient-to-r from-rose-500 to-pink-600 text-white font-cartoon text-lg font-bold inline-flex items-center gap-2">
+                <span>🎙️</span><span>${hasSpeechRec ? 'Mulai Bicara (Mikrofon)' : 'Simulasi Latihan Bicara'}</span>
+              </button>
+            </div>
+
+            <div id="speaking-result-box" class="hidden max-w-xl mx-auto p-4 rounded-2xl bg-white border-2 border-indigo-200 text-sm font-bold text-slate-700"></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function setSpeakingTarget(txt) {
+      playSFX('click');
+      const el = document.getElementById('speaking-target');
+      if (el) el.textContent = `"${txt}"`;
+    }
+
+    function startSpeakingRecognition() {
+      const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      const resultBox = document.getElementById('speaking-result-box');
+      const targetEl = document.getElementById('speaking-target');
+      if (!resultBox || !targetEl) return;
+
+      if (!SpeechRec) {
+        resultBox.classList.remove('hidden');
+        resultBox.innerHTML = `
+          <div class="text-amber-700">ℹ️ Browser/perangkat ini belum mendukung pengenalan suara otomatis.</div>
+          <div class="mt-1 text-slate-600">Silakan latih pengucapan kalimat target di atas bersama teman atau gurumu, lalu tekan tombol <b>Dengar Contoh</b> untuk mencocokkan pelafalan!</div>
+        `;
+        playSFX('correct');
+        return;
+      }
+
+      try {
+        const recognition = new SpeechRec();
+        recognition.lang = 'en-US';
+        recognition.interimResults = false;
+        recognition.maxAlternatives = 1;
+
+        resultBox.classList.remove('hidden');
+        resultBox.innerHTML = `<div class="text-rose-600 animate-pulse">🎙️ Mendengarkan suaramu... Silakan ucapkan kalimat target sekarang!</div>`;
+
+        recognition.onresult = (event) => {
+          const transcript = event.results[0][0].transcript;
+          const targetClean = targetEl.textContent.replace(/[^a-zA-Z0-9 ]/g, '').toLowerCase().trim();
+          const spokenClean = transcript.replace(/[^a-zA-Z0-9 ]/g, '').toLowerCase().trim();
+
+          const targetWords = targetClean.split(' ');
+          const matched = targetWords.filter(w => spokenClean.includes(w)).length;
+          const accuracy = Math.round((matched / targetWords.length) * 100);
+
+          playSFX(accuracy >= 60 ? 'correct' : 'wrong');
+          resultBox.innerHTML = `
+            <div class="text-xs text-slate-500">Suara yang terdeteksi:</div>
+            <div class="text-base text-indigo-900 font-extrabold my-1">"${transcript}"</div>
+            <div class="inline-block px-3 py-1 rounded-full ${accuracy >= 60 ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">
+              Skor Pelafalan: ${accuracy}% ${accuracy >= 80 ? '🌟 Luar Biasa!' : accuracy >= 60 ? '👍 Bagus! Terus berlatih!' : '💪 Coba ucapkan lebih perlahan & jelas!'}
+            </div>
+          `;
+        };
+
+        recognition.onerror = () => {
+          resultBox.innerHTML = `<div class="text-rose-600">⚠️ Mikrofon tidak terdeteksi atau izin ditolak. Pastikan izin mikrofon aktif di browser Anda.</div>`;
+        };
+
+        recognition.start();
+      } catch (err) {
+        resultBox.classList.remove('hidden');
+        resultBox.textContent = "Terjadi kendala mengakses mikrofon.";
+      }
+    }
+
+    // --- F. MENU GAME (5 EDUCATIONAL MINI-GAMES) ---
+    let g1SelectedEn = null;
+    let g1MatchedIds = [];
+    let g2Index = 0;
+    let g2Feedback = null;
+    let g3Index = 0;
+    let g3Chosen = [];
+    let g4Index = 0;
+    let g4Feedback = null;
+    let g5Index = 0;
+    let g5FiftyUsed = false;
+    let g5HiddenOpts = [];
+    let g5Finished = false;
+
+    function renderGamePage() {
+      const g = APP_STATE.activeGame;
+      const games = [
+        { id: 1, name: "Game 1: Word Matching", icon: "🃏" },
+        { id: 2, name: "Game 2: Guess Who Am I?", icon: "🕵️" },
+        { id: 3, name: "Game 3: Arrange Sentence", icon: "🧩" },
+        { id: 4, name: "Game 4: Vocab Challenge", icon: "⚡" },
+        { id: 5, name: "Game 5: English Star!", icon: "🌟" }
+      ];
+
+      return `
+        <div class="animate-pop max-w-6xl mx-auto space-y-6">
+          <!-- Header with Score & Stars -->
+          <div class="card-3d rounded-3xl p-5 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-extrabold">MENU 4 • EDU-GAMES ZONE</span>
+              <h2 class="font-cartoon text-2xl sm:text-3xl font-bold text-slate-800 mt-1">FUN ENGLISH GAMES</h2>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="px-4 py-2 rounded-2xl bg-yellow-100 border-2 border-yellow-300 font-cartoon font-bold text-amber-900 text-sm sm:text-base">
+                ⭐ Stars: ${APP_STATE.totalStars} | 🏆 Poin: ${APP_STATE.gameScore}
+              </div>
+              <button onclick="navigateTo('menu')" class="btn-3d px-4 py-2.5 rounded-2xl bg-indigo-600 text-white font-cartoon font-bold text-sm">
+                🏠 Menu Utama
+              </button>
+            </div>
+          </div>
+
+          <!-- Game Selector Tabs -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+            ${games.map(item => `
+              <button onclick="switchGame(${item.id})"
+                class="p-3 rounded-2xl font-cartoon font-bold text-xs sm:text-sm border-2 transition flex items-center justify-center gap-1.5 ${
+                  g === item.id
+                    ? 'bg-gradient-to-r from-amber-400 to-orange-500 text-white border-white shadow-lg'
+                    : 'bg-white/90 text-slate-700 border-slate-200 hover:border-amber-300'
+                }">
+                <span>${item.icon}</span><span>${item.name}</span>
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Active Game Arena -->
+          <div class="card-3d rounded-3xl p-6 sm:p-8">
+            ${g === 1 ? renderGame1WordMatching() : ''}
+            ${g === 2 ? renderGame2GuessWho() : ''}
+            ${g === 3 ? renderGame3Arrange() : ''}
+            ${g === 4 ? renderGame4Vocab() : ''}
+            ${g === 5 ? renderGame5EnglishStar() : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    function switchGame(id) {
+      playSFX('click');
+      APP_STATE.activeGame = id;
+      renderApp();
+    }
+
+    // Game 1: Word Matching
+    function renderGame1WordMatching() {
+      const allMatched = g1MatchedIds.length === GAME1_PAIRS.length;
+      const shuffledIndo = [...GAME1_PAIRS].sort((a, b) => a.id % 2 - b.id % 2 || b.id - a.id);
+
+      return `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="font-cartoon text-2xl font-bold text-amber-900">🃏 GAME 1: WORD MATCHING</h3>
+              <p class="text-slate-600 text-sm font-semibold">Klik kosakata Bahasa Inggris di kiri, lalu klik arti Bahasa Indonesianya di kanan!</p>
+            </div>
+            <button onclick="g1SelectedEn = null; g1MatchedIds = []; renderApp()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-xs">🔄 Main Ulang</button>
+          </div>
+
+          ${allMatched ? `
+            <div class="p-6 rounded-3xl bg-emerald-50 border-2 border-emerald-300 text-center space-y-2 animate-pop">
+              <div class="text-4xl">🎉🌟🏆</div>
+              <div class="font-cartoon text-2xl font-bold text-emerald-900">Selamat! Semua Pasangan Kata Cocok!</div>
+              <p class="text-sm font-bold text-emerald-700">Kamu mendapatkan +3 Bintang dan +60 Poin!</p>
+            </div>
+          ` : ''}
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+            <!-- English Column -->
+            <div class="space-y-2.5">
+              <div class="text-xs font-extrabold text-sky-700 uppercase">🇬🇧 English Vocabulary</div>
+              ${GAME1_PAIRS.map(p => {
+                const matched = g1MatchedIds.includes(p.id);
+                const selected = g1SelectedEn === p.id;
+                return `
+                  <button onclick="selectG1En(${p.id})" ${matched ? 'disabled' : ''}
+                    class="w-full p-3.5 rounded-2xl border-2 font-cartoon font-bold text-base text-left transition flex items-center justify-between ${
+                      matched ? 'bg-emerald-100 border-emerald-400 text-emerald-800 opacity-70' :
+                      selected ? 'bg-sky-500 border-sky-600 text-white shadow-md scale-[1.01]' :
+                      'bg-white hover:bg-sky-50 border-sky-200 text-slate-800'
+                    }">
+                    <span>${p.en}</span>
+                    <span>${matched ? '✅' : '🔊'}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- Indonesian Column -->
+            <div class="space-y-2.5">
+              <div class="text-xs font-extrabold text-pink-700 uppercase">🇮🇩 Arti Bahasa Indonesia</div>
+              ${shuffledIndo.map(p => {
+                const matched = g1MatchedIds.includes(p.id);
+                return `
+                  <button onclick="selectG1Id(${p.id})" ${matched ? 'disabled' : ''}
+                    class="w-full p-3.5 rounded-2xl border-2 font-bold text-base text-left transition flex items-center justify-between ${
+                      matched ? 'bg-emerald-100 border-emerald-400 text-emerald-800 opacity-70' :
+                      'bg-white hover:bg-pink-50 border-pink-200 text-slate-800'
+                    }">
+                    <span>${p.id}</span>
+                    <span>${matched ? '✅' : '❓'}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function selectG1En(id) {
+      playSFX('click');
+      g1SelectedEn = id;
+      const item = GAME1_PAIRS.find(p => p.id === id);
+      if (item) speakText(item.en, 'en-US', 1.05, 0.95);
+      renderApp();
+    }
+
+    function selectG1Id(id) {
+      if (!g1SelectedEn) {
+        showToast('Pilih kosakata bahasa Inggris di kolom kiri terlebih dahulu!', 'warning');
+        return;
+      }
+      if (g1SelectedEn === id) {
+        g1MatchedIds.push(id);
+        g1SelectedEn = null;
+        APP_STATE.gameScore += 10;
+        playSFX('correct');
+        if (g1MatchedIds.length === GAME1_PAIRS.length) {
+          APP_STATE.totalStars += 3;
+          playSFX('fanfare');
+        }
+      } else {
+        playSFX('wrong');
+        showToast('Belum cocok! Coba pasangkan lagi.', 'warning');
+      }
+      renderApp();
+    }
+
+    // Game 2: Guess Who Am I?
+    function renderGame2GuessWho() {
+      const item = GAME2_CLUES[g2Index];
+      return `
+        <div class="space-y-5 max-w-2xl mx-auto text-center">
+          <div class="flex items-center justify-between">
+            <span class="px-3 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-extrabold">Ronde ${g2Index + 1} / ${GAME2_CLUES.length}</span>
+            <button onclick="g2Index = 0; g2Feedback = null; renderApp()" class="text-xs font-bold text-slate-500 hover:underline">🔄 Ulangi Game</button>
+          </div>
+          <h3 class="font-cartoon text-2xl font-bold text-purple-900">🕵️ GAME 2: GUESS WHO AM I?</h3>
+          <p class="text-slate-600 text-sm font-semibold">Baca 3 petunjuk identitas di bawah ini dan tebak siapakah aku!</p>
+
+          <div class="bg-purple-50 border-2 border-purple-200 rounded-3xl p-5 space-y-2.5 text-left">
+            ${item.clues.map((c, idx) => `
+              <div class="p-3 rounded-xl bg-white border border-purple-100 font-bold text-slate-800 flex items-center justify-between">
+                <span>🔍 Clue ${idx + 1}: "${c}"</span>
+                <button onclick="speakText('${c.replace(/'/g, "\\'")}', 'en-US', 1.05, 0.95)" class="text-sm">🔊</button>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            ${item.options.map(opt => `
+              <button onclick="answerGame2('${opt}')"
+                class="btn-3d p-3.5 rounded-2xl bg-white hover:bg-indigo-50 border-2 border-indigo-200 font-cartoon text-lg font-bold text-indigo-900">
+                ${opt}
+              </button>
+            `).join('')}
+          </div>
+
+          ${g2Feedback ? `
+            <div class="p-4 rounded-2xl font-bold text-sm ${g2Feedback.ok ? 'bg-emerald-100 text-emerald-900' : 'bg-rose-100 text-rose-900'}">
+              ${g2Feedback.msg}
+              ${g2Feedback.ok && g2Index < GAME2_CLUES.length - 1 ? `
+                <button onclick="g2Index++; g2Feedback = null; renderApp()" class="ml-3 px-4 py-1.5 rounded-xl bg-emerald-600 text-white text-xs">Ronde Berikutnya ➔</button>
+              ` : ''}
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function answerGame2(opt) {
+      const item = GAME2_CLUES[g2Index];
+      if (opt === item.answer) {
+        playSFX('correct');
+        APP_STATE.gameScore += 15;
+        APP_STATE.totalStars += 1;
+        g2Feedback = { ok: true, msg: `🎉 Benar! Jawabannya adalah ${item.answer}! (+15 Poin, +1 ⭐)` };
+      } else {
+        playSFX('wrong');
+        g2Feedback = { ok: false, msg: `❌ Kurang tepat! Baca petunjuknya lagi ya.` };
+      }
+      renderApp();
+    }
+
+    // Game 3: Arrange the Sentence
+    function renderGame3Arrange() {
+      const item = GAME3_SENTENCES[g3Index];
+      const built = g3Chosen.join(' ');
+      const done = g3Chosen.length === item.words.length;
+      const right = built === item.target;
+
+      return `
+        <div class="space-y-5 max-w-2xl mx-auto text-center">
+          <div class="flex items-center justify-between">
+            <span class="px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs font-extrabold">Soal ${g3Index + 1} / ${GAME3_SENTENCES.length}</span>
+            <button onclick="g3Chosen = []; renderApp()" class="text-xs font-bold text-rose-600">Reset Kata</button>
+          </div>
+          <h3 class="font-cartoon text-2xl font-bold text-sky-900">🧩 GAME 3: ARRANGE THE SENTENCE</h3>
+          <p class="text-slate-600 text-sm font-semibold">Susun kata acak berikut menjadi kalimat bahasa Inggris yang benar!</p>
+
+          <div class="min-h-[56px] p-4 rounded-2xl bg-sky-50 border-2 border-dashed border-sky-300 flex flex-wrap justify-center gap-2 font-cartoon text-lg text-sky-950">
+            ${g3Chosen.length === 0 ? '<span class="text-slate-400 text-sm font-sans">Klik kata di bawah...</span>' : g3Chosen.map(w => `<span class="px-3.5 py-1 rounded-xl bg-sky-600 text-white">${w}</span>`).join('')}
+          </div>
+
+          <div class="flex flex-wrap justify-center gap-2.5">
+            ${item.words.map(w => {
+              const used = g3Chosen.includes(w);
+              return `
+                <button onclick="pickG3Word('${w}')" ${used ? 'disabled' : ''}
+                  class="btn-3d px-5 py-2.5 rounded-2xl font-cartoon font-bold text-base ${used ? 'bg-slate-200 text-slate-400' : 'bg-amber-300 text-amber-950'}">
+                  ${w}
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          ${done ? `
+            <div class="p-4 rounded-2xl font-bold text-sm ${right ? 'bg-emerald-100 text-emerald-900' : 'bg-rose-100 text-rose-900'}">
+              ${right ? `🎉 Tepat Sekali! "${built}" (+15 Poin, +1 ⭐)` : '❌ Belum tepat! Klik Reset Kata untuk mencoba lagi.'}
+              ${right && g3Index < GAME3_SENTENCES.length - 1 ? `
+                <button onclick="g3Index++; g3Chosen = []; renderApp()" class="ml-3 px-4 py-1.5 rounded-xl bg-emerald-600 text-white text-xs">Lanjut ➔</button>
+              ` : ''}
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function pickG3Word(w) {
+      playSFX('click');
+      g3Chosen.push(w);
+      const item = GAME3_SENTENCES[g3Index];
+      if (g3Chosen.length === item.words.length) {
+        if (g3Chosen.join(' ') === item.target) {
+          playSFX('correct');
+          APP_STATE.gameScore += 15;
+          APP_STATE.totalStars += 1;
+          speakText(item.target, 'en-US', 1.05, 0.95);
+        } else {
+          playSFX('wrong');
+        }
+      }
+      renderApp();
+    }
+
+    // Game 4: Vocabulary Challenge
+    function renderGame4Vocab() {
+      const item = GAME4_VOCAB[g4Index];
+      return `
+        <div class="space-y-5 max-w-2xl mx-auto text-center">
+          <div class="flex items-center justify-between">
+            <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold">Pertanyaan ${g4Index + 1} / ${GAME4_VOCAB.length}</span>
+            <button onclick="g4Index = 0; g4Feedback = null; renderApp()" class="text-xs font-bold text-slate-500">🔄 Ulangi</button>
+          </div>
+          <h3 class="font-cartoon text-2xl font-bold text-emerald-900">⚡ GAME 4: VOCABULARY CHALLENGE</h3>
+          <div class="p-5 rounded-3xl bg-emerald-50 border-2 border-emerald-200 font-cartoon text-xl text-slate-800">
+            ${item.q}
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            ${item.opts.map(opt => `
+              <button onclick="answerGame4('${opt}')"
+                class="btn-3d p-3.5 rounded-2xl bg-white hover:bg-emerald-50 border-2 border-emerald-200 font-bold text-base text-slate-800">
+                ${opt}
+              </button>
+            `).join('')}
+          </div>
+          ${g4Feedback ? `
+            <div class="p-4 rounded-2xl font-bold text-sm ${g4Feedback.ok ? 'bg-emerald-100 text-emerald-900' : 'bg-rose-100 text-rose-900'}">
+              ${g4Feedback.msg}
+              ${g4Feedback.ok && g4Index < GAME4_VOCAB.length - 1 ? `
+                <button onclick="g4Index++; g4Feedback = null; renderApp()" class="ml-3 px-4 py-1.5 rounded-xl bg-emerald-600 text-white text-xs">Soal Berikutnya ➔</button>
+              ` : ''}
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function answerGame4(opt) {
+      const item = GAME4_VOCAB[g4Index];
+      if (opt === item.ans) {
+        playSFX('correct');
+        APP_STATE.gameScore += 15;
+        APP_STATE.totalStars += 1;
+        speakText(opt, 'en-US', 1.05, 0.95);
+        g4Feedback = { ok: true, msg: `🌟 Hebat! Jawabanmu benar: ${opt} (+15 Poin, +1 ⭐)` };
+      } else {
+        playSFX('wrong');
+        g4Feedback = { ok: false, msg: `❌ Kurang tepat! Coba pilih jawaban lain.` };
+      }
+      renderApp();
+    }
+
+    // Game 5: Who Wants To Be An English Star?
+    function renderGame5EnglishStar() {
+      if (g5Finished) {
+        return `
+          <div class="text-center space-y-4 py-6 max-w-xl mx-auto animate-pop">
+            <div class="text-6xl">🏆🌟👑</div>
+            <h3 class="font-cartoon text-3xl font-bold text-indigo-900">YOU ARE AN ENGLISH STAR!</h3>
+            <p class="text-slate-600 font-bold">Luar biasa! Kamu berhasil menyelesaikan seluruh level tantangan kuis bintang!</p>
+            <div class="p-4 rounded-2xl bg-amber-100 border-2 border-amber-300 font-cartoon text-xl text-amber-950">
+              Total Bintang: ⭐ ${APP_STATE.totalStars} | Total Skor: ${APP_STATE.gameScore}
+            </div>
+            <button onclick="g5Index = 0; g5FiftyUsed = false; g5HiddenOpts = []; g5Finished = false; renderApp()"
+              class="btn-3d px-6 py-3 rounded-2xl bg-indigo-600 text-white font-cartoon font-bold">
+              🔄 Mainkan Lagi dari Level 1
+            </button>
+          </div>
+        `;
+      }
+
+      const item = GAME5_STAR_QUIZ[g5Index];
+      return `
+        <div class="space-y-5 max-w-2xl mx-auto">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-xs font-extrabold">
+              LEVEL ${item.level} • HADIAH ${'⭐'.repeat(item.stars)}
+            </span>
+            <button onclick="useFiftyFifty()" ${g5FiftyUsed ? 'disabled' : ''}
+              class="px-3.5 py-1.5 rounded-xl font-bold text-xs border-2 ${g5FiftyUsed ? 'bg-slate-200 text-slate-400 border-slate-200' : 'bg-amber-300 text-amber-950 border-amber-400 hover:bg-amber-400'}">
+              💡 Bantuan 50:50 ${g5FiftyUsed ? '(Terpakai)' : ''}
+            </button>
+          </div>
+
+          <h3 class="font-cartoon text-2xl font-bold text-center text-indigo-950">🌟 GAME 5: WHO WANTS TO BE AN ENGLISH STAR?</h3>
+
+          <div class="p-5 rounded-3xl bg-gradient-to-r from-indigo-900 to-purple-900 text-white font-cartoon text-lg sm:text-xl text-center shadow-lg border-4 border-amber-300">
+            ${item.q}
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            ${item.opts.map((opt, idx) => {
+              const hidden = g5HiddenOpts.includes(opt);
+              return `
+                <button onclick="answerGame5('${opt}')" ${hidden ? 'disabled' : ''}
+                  class="btn-3d p-4 rounded-2xl font-bold text-sm sm:text-base text-left border-2 transition ${
+                    hidden
+                      ? 'opacity-20 bg-slate-200 border-slate-300 cursor-not-allowed'
+                      : 'bg-white hover:bg-amber-50 border-indigo-200 text-indigo-950'
+                  }">
+                  <span class="text-amber-600 font-extrabold mr-2">${String.fromCharCode(65 + idx)}.</span>${opt}
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function useFiftyFifty() {
+      if (g5FiftyUsed) return;
+      playSFX('click');
+      const item = GAME5_STAR_QUIZ[g5Index];
+      const wrongOpts = item.opts.filter(o => o !== item.ans);
+      g5HiddenOpts = wrongOpts.slice(0, 2);
+      g5FiftyUsed = true;
+      renderApp();
+    }
+
+    function answerGame5(opt) {
+      const item = GAME5_STAR_QUIZ[g5Index];
+      if (opt === item.ans) {
+        playSFX('correct');
+        APP_STATE.totalStars += item.stars;
+        APP_STATE.gameScore += item.stars * 10;
+        g5HiddenOpts = [];
+        if (g5Index < GAME5_STAR_QUIZ.length - 1) {
+          showToast(`Level ${item.level} Lolos! +${item.stars} ⭐`, 'success');
+          g5Index++;
+        } else {
+          playSFX('fanfare');
+          g5Finished = true;
+        }
+      } else {
+        playSFX('wrong');
+        showToast('Jawaban kurang tepat! Coba pikirkan kembali.', 'warning');
+      }
+      renderApp();
+    }
+
+    // --- G. MENU LKPD (DIGITAL STUDENT WORKSHEET) ---
+    function renderLKPDPage() {
+      const w = APP_STATE.lkpd;
+      return `
+        <div class="animate-pop max-w-5xl mx-auto space-y-6">
+          <!-- Top Action Bar (No Print) -->
+          <div class="card-3d rounded-3xl p-5 flex flex-wrap items-center justify-between gap-4 no-print">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-pink-100 text-pink-800 text-xs font-extrabold">MENU 5 • LEMBAR KERJA PESERTA DIDIK</span>
+              <h2 class="font-cartoon text-2xl sm:text-3xl font-bold text-slate-800 mt-1">DIGITAL STUDENT WORKSHEET (LKPD)</h2>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="window.print()" class="btn-3d px-4 py-2.5 rounded-2xl bg-emerald-500 text-white font-cartoon font-bold text-sm flex items-center gap-1.5">
+                <span>🖨️</span><span>Cetak / Simpan PDF</span>
+              </button>
+              <button onclick="navigateTo('menu')" class="btn-3d px-4 py-2.5 rounded-2xl bg-indigo-600 text-white font-cartoon font-bold text-sm">
+                🏠 Menu Utama
+              </button>
+            </div>
+          </div>
+
+          <!-- Printable Worksheet Paper -->
+          <div id="lkpd-printable" class="card-3d rounded-3xl p-6 sm:p-10 space-y-7 bg-white">
+            <!-- Worksheet Header -->
+            <div class="border-b-4 border-indigo-600 pb-4 text-center">
+              <div class="text-xs font-extrabold text-indigo-600 tracking-widest uppercase">SMP NEGERI 2 KALIANDA • BAHASA INGGRIS KELAS VII (FASE D)</div>
+              <h2 class="font-cartoon text-3xl font-bold text-slate-900 mt-1">STUDENT WORKSHEET</h2>
+              <div class="inline-block mt-1 px-4 py-1 rounded-full bg-pink-100 text-pink-800 font-cartoon font-bold text-sm">
+                TOPIC: ABOUT ME
+              </div>
+            </div>
+
+            <!-- Student Identity Box -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 bg-sky-50 p-4 rounded-2xl border-2 border-sky-200">
+              <div>
+                <label class="text-xs font-extrabold text-sky-900">Name (Nama Siswa):</label>
+                <input type="text" value="${w.name}" oninput="APP_STATE.lkpd.name = this.value" placeholder="Nama lengkap..."
+                  class="w-full mt-1 px-3 py-1.5 rounded-xl border border-sky-300 bg-white text-sm font-bold" />
+              </div>
+              <div>
+                <label class="text-xs font-extrabold text-sky-900">Class (Kelas):</label>
+                <input type="text" value="${w.className}" oninput="APP_STATE.lkpd.className = this.value" placeholder="Contoh: VII A"
+                  class="w-full mt-1 px-3 py-1.5 rounded-xl border border-sky-300 bg-white text-sm font-bold" />
+              </div>
+              <div>
+                <label class="text-xs font-extrabold text-sky-900">Number (No. Absen):</label>
+                <input type="text" value="${w.number}" oninput="APP_STATE.lkpd.number = this.value" placeholder="Contoh: 12"
+                  class="w-full mt-1 px-3 py-1.5 rounded-xl border border-sky-300 bg-white text-sm font-bold" />
+              </div>
+              <div>
+                <label class="text-xs font-extrabold text-sky-900">Date (Tanggal):</label>
+                <input type="date" value="${w.date}" oninput="APP_STATE.lkpd.date = this.value"
+                  class="w-full mt-1 px-3 py-1.5 rounded-xl border border-sky-300 bg-white text-sm font-bold" />
+              </div>
+            </div>
+
+            <!-- Kegiatan 1: READ AND IDENTIFY -->
+            <div class="space-y-3">
+              <h3 class="font-cartoon text-xl font-bold text-indigo-900 bg-indigo-50 px-4 py-2 rounded-xl border-l-4 border-indigo-600">
+                Kegiatan 1: READ AND IDENTIFY
+              </h3>
+              <p class="text-sm font-semibold text-slate-600">Bacalah teks perkenalan berikut dengan saksama, lalu lengkapi tabel informasi di bawahnya!</p>
+              <div class="p-4 rounded-2xl bg-amber-50 border-2 border-amber-200 text-slate-800 font-semibold text-sm sm:text-base leading-relaxed">
+                "Hello, friends! My name is <b>Raka Wijaya</b>. I am <b>13 years old</b>. I live at <b>Jalan Raden Intan No. 15, Kalianda</b>. I am a student at <b>SMPN 2 Kalianda</b> and I am in <b>Class VII C</b>. My hobby is <b>playing football</b>. Nice to meet you!"
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                ${[
+                  { key: 'name', label: '1. Full Name', ans: 'Raka Wijaya' },
+                  { key: 'age', label: '2. Age', ans: '13 years old' },
+                  { key: 'address', label: '3. Address', ans: 'Jalan Raden Intan No. 15, Kalianda' },
+                  { key: 'school', label: '4. School', ans: 'SMPN 2 Kalianda' },
+                  { key: 'className', label: '5. Class', ans: 'VII C' },
+                  { key: 'hobby', label: '6. Hobby', ans: 'playing football' }
+                ].map(f => `
+                  <div class="p-3 rounded-xl border border-slate-200 bg-slate-50">
+                    <label class="text-xs font-extrabold text-slate-700">${f.label}</label>
+                    <input type="text" value="${w.k1[f.key]}" oninput="APP_STATE.lkpd.k1['${f.key}'] = this.value"
+                      class="w-full mt-1 px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-sm font-bold" />
+                    ${w.checked ? `<div class="text-[11px] font-bold text-emerald-700 mt-1">Kunci: ${f.ans}</div>` : ''}
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Kegiatan 2: COMPLETE THE SENTENCES -->
+            <div class="space-y-3">
+              <h3 class="font-cartoon text-xl font-bold text-indigo-900 bg-indigo-50 px-4 py-2 rounded-xl border-l-4 border-indigo-600">
+                Kegiatan 2: COMPLETE THE SENTENCES
+              </h3>
+              <p class="text-sm font-semibold text-slate-600">Lengkapilah kalimat berikut berdasarkan informasi dirimu sendiri!</p>
+              <div class="space-y-2.5 text-sm font-bold text-slate-800">
+                <div>1. Hello! My name is <input type="text" value="${w.k2[0]}" oninput="APP_STATE.lkpd.k2[0] = this.value" class="border-b-2 border-indigo-400 px-2 py-0.5 w-48 focus:outline-none" />.</div>
+                <div>2. You can call me <input type="text" value="${w.k2[1]}" oninput="APP_STATE.lkpd.k2[1] = this.value" class="border-b-2 border-indigo-400 px-2 py-0.5 w-40 focus:outline-none" />.</div>
+                <div>3. I am <input type="text" value="${w.k2[2]}" oninput="APP_STATE.lkpd.k2[2] = this.value" class="border-b-2 border-indigo-400 px-2 py-0.5 w-24 focus:outline-none" /> years old.</div>
+                <div>4. I live in <input type="text" value="${w.k2[3]}" oninput="APP_STATE.lkpd.k2[3] = this.value" class="border-b-2 border-indigo-400 px-2 py-0.5 w-48 focus:outline-none" />.</div>
+                <div>5. My hobby is <input type="text" value="${w.k2[4]}" oninput="APP_STATE.lkpd.k2[4] = this.value" class="border-b-2 border-indigo-400 px-2 py-0.5 w-48 focus:outline-none" />.</div>
+              </div>
+            </div>
+
+            <!-- Kegiatan 3: ARRANGE THE WORDS -->
+            <div class="space-y-3">
+              <h3 class="font-cartoon text-xl font-bold text-indigo-900 bg-indigo-50 px-4 py-2 rounded-xl border-l-4 border-indigo-600">
+                Kegiatan 3: ARRANGE THE WORDS
+              </h3>
+              <p class="text-sm font-semibold text-slate-600">Susunlah kata-kata acak berikut menjadi kalimat yang benar!</p>
+              <div class="space-y-2.5 text-sm">
+                ${[
+                  { q: "1. morning - Good - everyone!", ans: "Good morning everyone!" },
+                  { q: "2. student - a - am - I - SMPN 2 Kalianda - of", ans: "I am a student of SMPN 2 Kalianda" },
+                  { q: "3. your - is - What - name?", ans: "What is your name?" },
+                  { q: "4. from - come - I - Lampung", ans: "I come from Lampung" },
+                  { q: "5. meet - to - Nice - you!", ans: "Nice to meet you!" }
+                ].map((item, idx) => `
+                  <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="font-bold text-slate-700 mb-1">${item.q}</div>
+                    <input type="text" value="${w.k3[idx]}" oninput="APP_STATE.lkpd.k3[${idx}] = this.value"
+                      placeholder="Tulis kalimat yang benar di sini..."
+                      class="w-full px-3 py-1.5 rounded-lg border border-slate-300 bg-white font-bold text-indigo-900" />
+                    ${w.checked ? `<div class="text-xs font-bold text-emerald-700 mt-1">Kunci Jawaban: ${item.ans}</div>` : ''}
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Kegiatan 4: WRITE ABOUT YOURSELF -->
+            <div class="space-y-3">
+              <h3 class="font-cartoon text-xl font-bold text-indigo-900 bg-indigo-50 px-4 py-2 rounded-xl border-l-4 border-indigo-600">
+                Kegiatan 4: WRITE ABOUT YOURSELF
+              </h3>
+              <p class="text-sm font-semibold text-slate-600">Tulislah sebuah paragraf sederhana (5–7 kalimat) tentang dirimu sendiri dalam bahasa Inggris!</p>
+              <textarea rows="4" oninput="APP_STATE.lkpd.k4 = this.value"
+                placeholder="Hello! Let me introduce myself. My name is..."
+                class="w-full p-4 rounded-2xl border-2 border-indigo-200 text-sm font-bold text-slate-800 focus:outline-none focus:border-indigo-500">${w.k4}</textarea>
+            </div>
+
+            <!-- Kegiatan 5: SPEAKING ACTIVITY -->
+            <div class="space-y-3">
+              <h3 class="font-cartoon text-xl font-bold text-indigo-900 bg-indigo-50 px-4 py-2 rounded-xl border-l-4 border-indigo-600">
+                Kegiatan 5: SPEAKING ACTIVITY
+              </h3>
+              <div class="p-4 rounded-2xl bg-pink-50 border-2 border-pink-200 space-y-2 text-sm">
+                <p class="font-bold text-pink-950">Instruksi Praktik Berbicara:</p>
+                <p class="text-slate-700 font-semibold">Berpasanganlah dengan teman sebangkumu atau maju ke depan kelas, lalu perkenalkan dirimu secara lisan berdasarkan teks yang telah kamu tulis pada Kegiatan 4 dengan percaya diri!</p>
+                <label class="inline-flex items-center gap-2 pt-2 font-extrabold text-emerald-800 cursor-pointer">
+                  <input type="checkbox" ${w.k5Done ? 'checked' : ''} onchange="APP_STATE.lkpd.k5Done = this.checked" class="w-5 h-5 rounded text-emerald-600" />
+                  <span>Saya sudah mempraktikkan perkenalan diri secara lisan!</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Submit / Check LKPD Button -->
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t-2 border-slate-100 no-print">
+              <button onclick="APP_STATE.lkpd.checked = true; playSFX('correct'); showToast('Kunci pemeriksaan Kegiatan 1 & 3 ditampilkan!', 'success'); renderApp()"
+                class="btn-3d px-6 py-3 rounded-2xl bg-indigo-600 text-white font-cartoon font-bold">
+                ✅ Periksa & Tampilkan Kunci LKPD
+              </button>
+              <button onclick="window.print()" class="px-5 py-3 rounded-2xl bg-emerald-100 text-emerald-900 font-bold text-sm">
+                🖨️ Cetak Hasil LKPD
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // --- H. MENU EVALUASI (20 QUESTIONS + AUTO SCORE + RUBRICS) ---
+    function renderEvaluasiPage() {
+      const answeredCount = Object.keys(APP_STATE.evalAnswers).length;
+      let correctCount = 0;
+      EVALUATION_QUESTIONS.forEach(q => {
+        if (APP_STATE.evalAnswers[q.id] === q.answer) correctCount++;
+      });
+      const wrongCount = EVALUATION_QUESTIONS.length - correctCount;
+      const finalScore = correctCount * 5; // 20 * 5 = 100
+
+      let motivationMsg = "";
+      if (finalScore >= 85) motivationMsg = "🌟 LUAR BIASA! Kamu sangat menguasai materi 'About Me'. Pertahankan prestasimu!";
+      else if (finalScore >= 70) motivationMsg = "👍 BAGUS SEKALI! Pemahamanmu sudah baik. Pelajari kembali pembahasan soal yang masih keliru ya!";
+      else motivationMsg = "💪 TETAP SEMANGAT! Ayo baca kembali Menu Materi dan coba ulangi evaluasi untuk hasil yang lebih baik!";
+
+      return `
+        <div class="animate-pop max-w-5xl mx-auto space-y-6">
+          <!-- Header -->
+          <div class="card-3d rounded-3xl p-5 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-extrabold">MENU 6 • EVALUASI & PENILAIAN</span>
+              <h2 class="font-cartoon text-2xl sm:text-3xl font-bold text-slate-800 mt-1">EVALUASI PEMBELAJARAN (20 SOAL)</h2>
+            </div>
+            <button onclick="navigateTo('menu')" class="btn-3d px-4 py-2.5 rounded-2xl bg-indigo-600 text-white font-cartoon font-bold text-sm">
+              🏠 Menu Utama
+            </button>
+          </div>
+
+          <!-- Sub-navigation: 20 Soal vs Rubrik Guru -->
+          <div class="flex gap-3">
+            <button onclick="APP_STATE.evalTab = 'soal'; renderApp()"
+              class="px-5 py-3 rounded-2xl font-cartoon font-bold text-sm border-2 transition ${
+                APP_STATE.evalTab === 'soal' ? 'bg-indigo-600 text-white border-white shadow-md' : 'bg-white text-slate-700 border-slate-200'
+              }">
+              📝 Soal Evaluasi (20 Butir)
+            </button>
+            <button onclick="APP_STATE.evalTab = 'rubrik'; renderApp()"
+              class="px-5 py-3 rounded-2xl font-cartoon font-bold text-sm border-2 transition ${
+                APP_STATE.evalTab === 'rubrik' ? 'bg-purple-600 text-white border-white shadow-md' : 'bg-white text-slate-700 border-slate-200'
+              }">
+              📊 Rubrik Speaking & Writing (Guru)
+            </button>
+          </div>
+
+          ${APP_STATE.evalTab === 'rubrik' ? renderRubrikSection() : `
+            <!-- Score Result Card (Shown after Submit) -->
+            ${APP_STATE.evalSubmitted ? `
+              <div class="card-3d rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 border-4 border-indigo-300 text-center space-y-4 animate-pop">
+                <div class="text-5xl">${finalScore >= 85 ? '🏆🎉' : finalScore >= 70 ? '🌟👏' : '📚💪'}</div>
+                <h3 class="font-cartoon text-3xl font-bold text-indigo-950">HASIL EVALUASI BELAJARMU</h3>
+                <div class="inline-block px-8 py-4 rounded-3xl bg-white border-4 border-indigo-500 shadow-lg">
+                  <div class="text-xs font-extrabold text-slate-500 uppercase">Nilai Akhir (Skala 0–100)</div>
+                  <div class="font-cartoon text-5xl font-bold text-indigo-600">${finalScore}</div>
+                </div>
+                <div class="flex justify-center gap-4 text-sm sm:text-base font-extrabold">
+                  <span class="px-4 py-2 rounded-xl bg-emerald-100 text-emerald-800">✅ Benar: ${correctCount}</span>
+                  <span class="px-4 py-2 rounded-xl bg-rose-100 text-rose-800">❌ Salah: ${wrongCount}</span>
+                </div>
+                <p class="max-w-xl mx-auto font-bold text-slate-800 text-sm sm:text-base bg-white/80 p-4 rounded-2xl border border-indigo-100">
+                  ${motivationMsg}
+                </p>
+                <div>
+                  <button onclick="retakeEvaluation()" class="btn-3d px-6 py-3 rounded-2xl bg-amber-400 text-amber-950 font-cartoon font-bold">
+                    🔄 Ulangi Evaluasi
+                  </button>
+                </div>
+              </div>
+            ` : `
+              <div class="card-3d rounded-2xl p-4 flex flex-wrap items-center justify-between gap-2 bg-amber-50/90 border-2 border-amber-200">
+                <div class="text-sm font-bold text-amber-950">
+                  📌 Terjawab: <span class="text-indigo-700 font-extrabold">${answeredCount} / 20 Soal</span> (10 Pilihan Ganda, 5 Benar/Salah, 5 Melengkapi Kalimat)
+                </div>
+                <div class="text-xs font-bold text-slate-600">Kunci & pembahasan muncul setelah kamu menekan tombol Selesai!</div>
+              </div>
+            `}
+
+            <!-- 20 Questions List -->
+            <div class="space-y-4">
+              ${EVALUATION_QUESTIONS.map((q, idx) => {
+                const chosen = APP_STATE.evalAnswers[q.id];
+                const isCorrect = chosen === q.answer;
+                const badgeType = q.type === 'mc' ? 'Pilihan Ganda' : q.type === 'tf' ? 'Benar / Salah' : 'Melengkapi Kalimat';
+
+                return `
+                  <div class="card-3d rounded-3xl p-5 sm:p-6 space-y-3">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-extrabold">Soal No. ${idx + 1} • ${badgeType}</span>
+                      ${chosen !== undefined && !APP_STATE.evalSubmitted ? `<span class="text-xs font-bold text-indigo-600">✓ Jawaban tersimpan</span>` : ''}
+                    </div>
+                    <p class="font-bold text-slate-800 text-base sm:text-lg">${q.question}</p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                      ${q.options.map((opt, oIdx) => {
+                        let style = "bg-white hover:bg-indigo-50 border-slate-200 text-slate-800";
+                        if (!APP_STATE.evalSubmitted) {
+                          if (chosen === opt) style = "bg-indigo-600 text-white border-indigo-700 shadow";
+                        } else {
+                          if (opt === q.answer) style = "bg-emerald-500 text-white border-emerald-600";
+                          else if (chosen === opt) style = "bg-rose-500 text-white border-rose-600";
+                        }
+                        return `
+                          <button onclick="selectEvalAnswer(${q.id}, '${opt.replace(/'/g, "\\'")}')" ${APP_STATE.evalSubmitted ? 'disabled' : ''}
+                            class="p-3.5 rounded-2xl border-2 font-bold text-sm text-left transition ${style}">
+                            ${q.type === 'mc' ? String.fromCharCode(65 + oIdx) + '. ' : ''}${opt}
+                          </button>
+                        `;
+                      }).join('')}
+                    </div>
+
+                    <!-- Feedback & Explanation after submission -->
+                    ${APP_STATE.evalSubmitted ? `
+                      <div class="mt-2 p-3.5 rounded-2xl text-xs sm:text-sm font-bold ${isCorrect ? 'bg-emerald-50 text-emerald-900 border border-emerald-200' : 'bg-rose-50 text-rose-900 border border-rose-200'}">
+                        <div>${isCorrect ? '✅ Jawaban Kamu Benar!' : `❌ Jawaban Kamu Salah. Kunci Jawaban: ${q.answer}`}</div>
+                        <div class="mt-1 text-slate-700 font-semibold">💡 Pembahasan: ${q.explanation}</div>
+                      </div>
+                    ` : ''}
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- Submit Evaluation Footer -->
+            ${!APP_STATE.evalSubmitted ? `
+              <div class="card-3d rounded-3xl p-6 text-center space-y-3">
+                <p class="text-sm font-bold text-slate-600">Pastikan semua soal telah dijawab sebelum mengumpulkan evaluasi.</p>
+                <button onclick="submitEvaluation()" class="btn-3d px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-cartoon text-xl font-bold">
+                  🏁 SELESAI & LIHAT NILAI AKHIR
+                </button>
+              </div>
+            ` : ''}
+          `}
+        </div>
+      `;
+    }
+
+    function selectEvalAnswer(qId, opt) {
+      if (APP_STATE.evalSubmitted) return;
+      playSFX('click');
+      APP_STATE.evalAnswers[qId] = opt;
+      renderApp();
+    }
+
+    function submitEvaluation() {
+      const answered = Object.keys(APP_STATE.evalAnswers).length;
+      if (answered < EVALUATION_QUESTIONS.length) {
+        showToast(`Baru ${answered} dari 20 soal terjawab. Lengkapi semua soal terlebih dahulu!`, 'warning');
+        return;
+      }
+      APP_STATE.evalSubmitted = true;
+      playSFX('fanfare');
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function retakeEvaluation() {
+      playSFX('click');
+      APP_STATE.evalAnswers = {};
+      APP_STATE.evalSubmitted = false;
+      renderApp();
+    }
+
+    // Teacher Speaking & Writing Rubric Section
+    function renderRubrikSection() {
+      const r = APP_STATE.rubricScores;
+      const speakTotal = Math.round(((Number(r.s1) + Number(r.s2) + Number(r.s3)) / 12) * 100);
+      const writeTotal = Math.round(((Number(r.w1) + Number(r.w2) + Number(r.w3)) / 12) * 100);
+
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Speaking Rubric -->
+          <div class="card-3d rounded-3xl p-6 space-y-4">
+            <h3 class="font-cartoon text-xl font-bold text-indigo-900">🎙️ Rubrik Penilaian Berbicara (Speaking)</h3>
+            <p class="text-xs text-slate-600 font-semibold">Skala 1 (Perlu Bimbingan), 2 (Cukup), 3 (Baik), 4 (Sangat Baik)</p>
+            <div class="space-y-3 text-sm">
+              <div class="p-3 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-between gap-2">
+                <div><strong>1. Pronunciation (Pelafalan):</strong> Kejelasan pengucapan kata.</div>
+                <select onchange="APP_STATE.rubricScores.s1 = this.value; renderApp()" class="px-2.5 py-1 rounded-lg border font-bold">
+                  ${[1,2,3,4].map(n => `<option value="${n}" ${Number(r.s1)===n?'selected':''}>Skor ${n}</option>`).join('')}
+                </select>
+              </div>
+              <div class="p-3 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-between gap-2">
+                <div><strong>2. Fluency (Kelancaran):</strong> Alur berbicara tanpa jeda panjang.</div>
+                <select onchange="APP_STATE.rubricScores.s2 = this.value; renderApp()" class="px-2.5 py-1 rounded-lg border font-bold">
+                  ${[1,2,3,4].map(n => `<option value="${n}" ${Number(r.s2)===n?'selected':''}>Skor ${n}</option>`).join('')}
+                </select>
+              </div>
+              <div class="p-3 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-between gap-2">
+                <div><strong>3. Confidence (Percaya Diri):</strong> Sikap dan kontak mata saat tampil.</div>
+                <select onchange="APP_STATE.rubricScores.s3 = this.value; renderApp()" class="px-2.5 py-1 rounded-lg border font-bold">
+                  ${[1,2,3,4].map(n => `<option value="${n}" ${Number(r.s3)===n?'selected':''}>Skor ${n}</option>`).join('')}
+                </select>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl bg-indigo-600 text-white font-cartoon text-lg text-center">
+              Nilai Keterampilan Speaking: ${speakTotal} / 100
+            </div>
+          </div>
+
+          <!-- Writing Rubric -->
+          <div class="card-3d rounded-3xl p-6 space-y-4">
+            <h3 class="font-cartoon text-xl font-bold text-pink-900">✍️ Rubrik Penilaian Menulis (Writing)</h3>
+            <p class="text-xs text-slate-600 font-semibold">Skala 1 (Perlu Bimbingan), 2 (Cukup), 3 (Baik), 4 (Sangat Baik)</p>
+            <div class="space-y-3 text-sm">
+              <div class="p-3 rounded-xl bg-pink-50 border border-pink-200 flex items-center justify-between gap-2">
+                <div><strong>1. Content (Kelengkapan Isi):</strong> Mencakup nama, umur, alamat, sekolah, hobi.</div>
+                <select onchange="APP_STATE.rubricScores.w1 = this.value; renderApp()" class="px-2.5 py-1 rounded-lg border font-bold">
+                  ${[1,2,3,4].map(n => `<option value="${n}" ${Number(r.w1)===n?'selected':''}>Skor ${n}</option>`).join('')}
+                </select>
+              </div>
+              <div class="p-3 rounded-xl bg-pink-50 border border-pink-200 flex items-center justify-between gap-2">
+                <div><strong>2. Vocabulary & Grammar:</strong> Ketepatan kosakata & penggunaan to be (am/is/are).</div>
+                <select onchange="APP_STATE.rubricScores.w2 = this.value; renderApp()" class="px-2.5 py-1 rounded-lg border font-bold">
+                  ${[1,2,3,4].map(n => `<option value="${n}" ${Number(r.w2)===n?'selected':''}>Skor ${n}</option>`).join('')}
+                </select>
+              </div>
+              <div class="p-3 rounded-xl bg-pink-50 border border-pink-200 flex items-center justify-between gap-2">
+                <div><strong>3. Mechanics (Ejaan & Tanda Baca):</strong> Huruf kapital dan titik yang tepat.</div>
+                <select onchange="APP_STATE.rubricScores.w3 = this.value; renderApp()" class="px-2.5 py-1 rounded-lg border font-bold">
+                  ${[1,2,3,4].map(n => `<option value="${n}" ${Number(r.w3)===n?'selected':''}>Skor ${n}</option>`).join('')}
+                </select>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl bg-pink-600 text-white font-cartoon text-lg text-center">
+              Nilai Keterampilan Writing: ${writeTotal} / 100
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // --- I. MENU PENGEMBANG (DEVELOPER PROFILE) ---
+    function renderPengembangPage() {
+      const closingQuote = "Thank you for learning with English Adventure. Keep learning and never stop improving your English!";
+      return `
+        <div class="animate-pop max-w-4xl mx-auto space-y-6">
+          <div class="card-3d rounded-3xl p-5 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-cyan-100 text-cyan-800 text-xs font-extrabold">MENU 7 • PROFIL PENGEMBANG</span>
+              <h2 class="font-cartoon text-2xl sm:text-3xl font-bold text-slate-800 mt-1">DEVELOPER & EDUCATOR PROFILE</h2>
+            </div>
+            <button onclick="navigateTo('menu')" class="btn-3d px-4 py-2.5 rounded-2xl bg-indigo-600 text-white font-cartoon font-bold text-sm">
+              🏠 Menu Utama
+            </button>
+          </div>
+
+          <div class="card-3d rounded-[2.2rem] p-6 sm:p-10 space-y-6">
+            <div class="flex flex-col md:flex-row items-center gap-6 text-center md:text-left">
+              <div class="shrink-0">
+                ${getDeveloperSVG()}
+              </div>
+              <div class="space-y-2">
+                <span class="px-3.5 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-extrabold">PENGEMBANG MEDIA PEMBELAJARAN INTERAKTIF</span>
+                <h3 class="font-cartoon text-2xl sm:text-3xl font-bold text-slate-900">Hanny Rahma Hesarani, S.Pd., M.Pd.</h3>
+                <div class="text-indigo-700 font-extrabold text-base sm:text-lg">🏫 Guru Mata Pelajaran Bahasa Inggris — SMPN 2 Kalianda</div>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed font-semibold pt-1">
+                  Media Pembelajaran Interaktif (MPI) <strong>"ENGLISH ADVENTURE: ABOUT ME"</strong> dirancang khusus untuk peserta didik Kelas VII SMP (Fase D) guna menghadirkan pengalaman belajar bahasa Inggris yang menyenangkan, visual, interaktif, dan mudah diakses dari berbagai perangkat digital.
+                </p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+              <div class="p-5 rounded-2xl bg-sky-50 border-2 border-sky-200 space-y-2">
+                <h4 class="font-cartoon text-lg font-bold text-sky-900">🙏 Ucapan Terima Kasih</h4>
+                <p class="text-xs sm:text-sm text-slate-700 font-semibold leading-relaxed">
+                  Terima kasih kepada Keluarga Besar <strong>SMPN 2 Kalianda</strong>, rekan-rekan guru MGMP Bahasa Inggris, serta seluruh peserta didik kelas VII yang senantiasa bersemangat dalam berinovasi dan belajar bahasa Inggris.
+                </p>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-amber-50 border-2 border-amber-200 space-y-2">
+                <h4 class="font-cartoon text-lg font-bold text-amber-900">📚 Referensi Pembelajaran</h4>
+                <ul class="text-xs sm:text-sm text-slate-700 font-semibold space-y-1 list-disc pl-4">
+                  <li>Capaian Pembelajaran Bahasa Inggris Fase D (Kurikulum Merdeka).</li>
+                  <li>Buku Siswa <em>English for Nusantara</em> untuk SMP/MTs Kelas VII (Kemendikbudristek).</li>
+                  <li>Materi Esensial Perkenalan Diri (<em>Greeting & Introducing Oneself</em>).</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Closing Quote Banner -->
+            <div class="p-6 rounded-3xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-center space-y-3 shadow-lg">
+              <p class="font-cartoon text-lg sm:text-2xl font-bold leading-snug">
+                "${closingQuote}"
+              </p>
+              <button onclick="speakText('${closingQuote}', 'en-US', 1.08, 0.94)"
+                class="inline-flex items-center gap-2 px-5 py-2 rounded-xl bg-white/20 hover:bg-white/30 text-white font-bold text-xs sm:text-sm backdrop-blur transition">
+                <span>🔊</span><span>Dengarkan Pesan Penutup</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 7. INITIALIZE APPLICATION ON WINDOW LOAD
+    // =========================================================================
+    window.onload = function () {
+      loadVoices();
+      renderApp();
+    };
+  </script>
+</body>
+</html>
